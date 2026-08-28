@@ -1,0 +1,32 @@
+skill,category,jobs_unlocked
+Tableau,BI Tools,2705
+ETL,Data Engineering,1758
+Data Quality,Core Analytics,1194
+Agile,Business Skills,1015
+Machine Learning,AI Analytics,914
+Business Storytelling,Business Skills,761
+KPI Reporting,Business Skills,729
+Data Governance,Data Engineering,630
+Looker,BI Tools,584
+Data Modeling,Data Engineering,437
+Google Sheets,Core Analytics,396
+Jira,Business Skills,360
+Snowflake,Data Engineering,315
+Advanced Excel,Core Analytics,314
+dbt,Data Engineering,292
+BigQuery,Data Engineering,288
+Regression,Statistics,280
+A/B Testing,Statistics,268
+Looker Studio,BI Tools,250
+Airflow,Data Engineering,246
+Customer Segmentation,Marketing Analytics,244
+Forecasting,Statistics,201
+DAX,BI Tools,183
+Git,Programming,175
+Churn Analysis,Product Analytics,125
+Power Query,BI Tools,119
+NLP,AI Analytics,95
+Cohort Analysis,Product Analytics,83
+Requirements Gathering,Business Skills,44
+Funnel Analysis,Product Analytics,2
+Snowflake SQL,Data Engineering,1

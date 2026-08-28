@@ -1,0 +1,46 @@
+skill,category,found_in_resume
+SQL,Core Analytics,1
+Excel,Core Analytics,1
+Power BI,BI Tools,1
+Tableau,BI Tools,0
+Python,Programming,1
+pandas,Programming,1
+Statistics,Statistics,1
+A/B Testing,Statistics,0
+Regression,Statistics,0
+Dashboarding,BI Tools,1
+Data Visualization,BI Tools,1
+Stakeholder Communication,Business Skills,1
+Business Storytelling,Business Skills,0
+Product Sense,Business Skills,0
+Data Cleaning,Core Analytics,1
+ETL,Data Engineering,0
+DAX,BI Tools,0
+Data Modeling,Data Engineering,0
+Snowflake,Data Engineering,0
+Forecasting,Statistics,0
+Cohort Analysis,Product Analytics,0
+Attribution Analysis,Marketing Analytics,0
+Requirements Gathering,Business Skills,0
+Prompt Engineering,AI Analytics,0
+LLMs,AI Analytics,0
+BigQuery,Data Engineering,0
+Looker Studio,BI Tools,0
+Looker,BI Tools,0
+Google Sheets,Core Analytics,0
+KPI Reporting,Business Skills,0
+Funnel Analysis,Product Analytics,0
+Churn Analysis,Product Analytics,0
+Customer Segmentation,Marketing Analytics,0
+dbt,Data Engineering,0
+Airflow,Data Engineering,0
+Jira,Business Skills,0
+Agile,Business Skills,0
+Snowflake SQL,Data Engineering,0
+Power Query,BI Tools,0
+Advanced Excel,Core Analytics,0
+Data Governance,Data Engineering,0
+Data Quality,Core Analytics,0
+Machine Learning,AI Analytics,0
+NLP,AI Analytics,0
+Git,Programming,0
