@@ -1,0 +1,206 @@
+role_family,skill,postings
+BI / Reporting,Power BI,29
+BI / Reporting,SQL,25
+BI / Reporting,Dashboarding,17
+BI / Reporting,Excel,12
+BI / Reporting,Data Quality,12
+BI / Reporting,Data Modeling,9
+BI / Reporting,Tableau,8
+BI / Reporting,Python,7
+BI / Reporting,Data Visualization,7
+BI / Reporting,Forecasting,4
+BI / Reporting,ETL,4
+BI / Reporting,DAX,4
+BI / Reporting,Statistics,3
+BI / Reporting,Stakeholder Communication,3
+BI / Reporting,Machine Learning,3
+BI / Reporting,Data Warehousing,3
+BI / Reporting,Snowflake,2
+BI / Reporting,SSIS,2
+BI / Reporting,Power Query,2
+BI / Reporting,GCP,2
+BI / Reporting,Data Governance,2
+BI / Reporting,BigQuery,2
+BI / Reporting,Azure,2
+BI / Reporting,Advanced Excel,2
+BI / Reporting,Qlik,1
+BI / Reporting,Predictive Modeling,1
+BI / Reporting,Looker,1
+BI / Reporting,KPI Reporting,1
+BI / Reporting,Google Analytics,1
+BI / Reporting,Databricks,1
+BI / Reporting,Data Cleaning,1
+BI / Reporting,Communication Skills,1
+BI / Reporting,Business Storytelling,1
+BI / Reporting,Agile,1
+Business Analyst,Agile,383
+Business Analyst,Requirements Gathering,327
+Business Analyst,SQL,214
+Business Analyst,Jira,150
+Business Analyst,Stakeholder Communication,131
+Business Analyst,Power BI,116
+Business Analyst,Excel,103
+Business Analyst,Communication Skills,63
+Business Analyst,Data Quality,62
+Business Analyst,Python,61
+Business Analyst,Tableau,38
+Business Analyst,Data Visualization,36
+Business Analyst,Data Modeling,31
+Business Analyst,Dashboarding,25
+Business Analyst,Business Storytelling,24
+Business Analyst,Azure,23
+Business Analyst,Statistics,22
+Business Analyst,Forecasting,20
+Business Analyst,Machine Learning,17
+Business Analyst,Data Warehousing,17
+Business Analyst,KPI Reporting,12
+Business Analyst,Advanced Excel,12
+Business Analyst,Generative AI,11
+Business Analyst,ETL,10
+Business Analyst,Google Analytics,7
+Business Analyst,Data Governance,7
+Business Analyst,Git,6
+Business Analyst,AWS,6
+Business Analyst,Google Sheets,5
+Business Analyst,SSIS,4
+Business Analyst,Qlik,4
+Business Analyst,NLP,4
+Business Analyst,Databricks,4
+Business Analyst,Snowflake,3
+Business Analyst,Predictive Modeling,3
+Business Analyst,Looker,3
+Business Analyst,LLMs,3
+Business Analyst,GCP,3
+Business Analyst,Data Cleaning,3
+Business Analyst,A/B Testing,3
+Business Analyst,Spark,2
+Business Analyst,Regression,2
+Business Analyst,Redshift,2
+Business Analyst,Hadoop,2
+Business Analyst,DAX,2
+Business Analyst,Scikit-learn,1
+Business Analyst,R,1
+Business Analyst,Power Query,1
+Business Analyst,NumPy,1
+Business Analyst,Looker Studio,1
+Business Analyst,Funnel Analysis,1
+Data Analyst,SQL,347
+Data Analyst,Power BI,287
+Data Analyst,Python,234
+Data Analyst,Data Quality,142
+Data Analyst,Tableau,129
+Data Analyst,Excel,129
+Data Analyst,Statistics,118
+Data Analyst,Data Visualization,111
+Data Analyst,Machine Learning,104
+Data Analyst,Data Modeling,69
+Data Analyst,Dashboarding,69
+Data Analyst,ETL,50
+Data Analyst,Agile,43
+Data Analyst,Data Warehousing,38
+Data Analyst,Predictive Modeling,37
+Data Analyst,Forecasting,35
+Data Analyst,Advanced Excel,35
+Data Analyst,Azure,33
+Data Analyst,Data Governance,29
+Data Analyst,Snowflake,28
+Data Analyst,Stakeholder Communication,24
+Data Analyst,Databricks,23
+Data Analyst,Communication Skills,23
+Data Analyst,AWS,22
+Data Analyst,GCP,17
+Data Analyst,Business Storytelling,17
+Data Analyst,Data Cleaning,16
+Data Analyst,Spark,15
+Data Analyst,Redshift,15
+Data Analyst,Git,15
+Data Analyst,BigQuery,15
+Data Analyst,Google Analytics,14
+Data Analyst,DAX,14
+Data Analyst,NLP,12
+Data Analyst,R,11
+Data Analyst,Qlik,10
+Data Analyst,Looker,10
+Data Analyst,KPI Reporting,10
+Data Analyst,Hadoop,10
+Data Analyst,Regression,9
+Data Analyst,Requirements Gathering,8
+Data Analyst,SSIS,7
+Data Analyst,Jira,7
+Data Analyst,Power Query,5
+Data Analyst,NumPy,5
+Data Analyst,Looker Studio,5
+Data Analyst,Generative AI,5
+Data Analyst,pandas,4
+Data Analyst,dbt,4
+Data Analyst,LLMs,3
+Data Analyst,Scikit-learn,2
+Data Analyst,Prompt Engineering,2
+Data Analyst,Google Sheets,2
+Data Analyst,Funnel Analysis,2
+Data Analyst,Customer Segmentation,1
+Data Analyst,Airflow,1
+Data Analyst,A/B Testing,1
+Marketing Analyst,Power BI,2
+Marketing Analyst,Google Analytics,2
+Marketing Analyst,Excel,2
+Marketing Analyst,Dashboarding,1
+Marketing Analyst,Advanced Excel,1
+Operations Analyst,Data Quality,10
+Operations Analyst,Excel,9
+Operations Analyst,Forecasting,6
+Operations Analyst,SQL,4
+Operations Analyst,Power BI,4
+Operations Analyst,Tableau,3
+Operations Analyst,Machine Learning,3
+Operations Analyst,Dashboarding,2
+Operations Analyst,Stakeholder Communication,1
+Operations Analyst,SSIS,1
+Operations Analyst,Predictive Modeling,1
+Operations Analyst,Looker,1
+Operations Analyst,KPI Reporting,1
+Operations Analyst,Jira,1
+Operations Analyst,Google Sheets,1
+Operations Analyst,Data Visualization,1
+Operations Analyst,Data Governance,1
+Operations Analyst,Communication Skills,1
+Operations Analyst,Advanced Excel,1
+Operations Analyst,AWS,1
+Other Analyst,Excel,24
+Other Analyst,Advanced Excel,15
+Other Analyst,Power BI,14
+Other Analyst,SQL,7
+Other Analyst,Dashboarding,7
+Other Analyst,Statistics,6
+Other Analyst,Data Quality,6
+Other Analyst,Business Storytelling,6
+Other Analyst,Forecasting,5
+Other Analyst,Communication Skills,5
+Other Analyst,Stakeholder Communication,4
+Other Analyst,Python,4
+Other Analyst,Data Visualization,4
+Other Analyst,Machine Learning,2
+Other Analyst,Tableau,1
+Other Analyst,Power Query,1
+Other Analyst,NLP,1
+Other Analyst,Looker Studio,1
+Other Analyst,Google Sheets,1
+Other Analyst,Google Analytics,1
+Other Analyst,DAX,1
+Product Analyst,Agile,6
+Product Analyst,SQL,4
+Product Analyst,Python,4
+Product Analyst,Google Analytics,3
+Product Analyst,Excel,3
+Product Analyst,Statistics,2
+Product Analyst,Power BI,2
+Product Analyst,Jira,2
+Product Analyst,Forecasting,2
+Product Analyst,Dashboarding,2
+Product Analyst,Requirements Gathering,1
+Product Analyst,Machine Learning,1
+Product Analyst,Data Quality,1
+Product Analyst,Business Storytelling,1
+Product Analyst,BigQuery,1
+Product Analyst,Advanced Excel,1
+Product Analyst,A/B Testing,1

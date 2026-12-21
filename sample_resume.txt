@@ -1,0 +1,10 @@
+SAMPLE RESUME - replace with your own (this is only a demo input)
+
+Aspiring Data Analyst | MCA student
+Skills: SQL (MySQL), Python (pandas, NumPy), Excel (pivot tables, VLOOKUP), Power BI, Git, GitHub
+Data cleaning and data visualization, dashboards, statistics, communication skills
+
+Projects
+- Sales dashboard in Power BI with DAX measures and KPI reporting for monthly revenue
+- Python notebook: cleaned a 50,000-row CSV with pandas and summarised trends
+- SQL practice: joins, window functions and aggregate queries on a retail database

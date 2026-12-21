@@ -1,0 +1,10 @@
+{
+  "scraped_rows": 4280,
+  "after_role_filter": 4174,
+  "after_min_text_length": 3845,
+  "unique_postings": 3329,
+  "duplicates_removed": 516,
+  "by_market": {
+    "India": 3329
+  }
+}

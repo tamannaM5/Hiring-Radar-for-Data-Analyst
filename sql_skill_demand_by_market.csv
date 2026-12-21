@@ -1,0 +1,58 @@
+market,skill,postings,share_pct
+India,SQL,601,18.1
+India,Power BI,454,13.6
+India,Agile,433,13.0
+India,Requirements Gathering,336,10.1
+India,Python,310,9.3
+India,Excel,282,8.5
+India,Data Quality,233,7.0
+India,Tableau,179,5.4
+India,Stakeholder Communication,163,4.9
+India,Jira,160,4.8
+India,Data Visualization,159,4.8
+India,Statistics,151,4.5
+India,Machine Learning,130,3.9
+India,Dashboarding,123,3.7
+India,Data Modeling,109,3.3
+India,Communication Skills,93,2.8
+India,Forecasting,72,2.2
+India,Advanced Excel,67,2.0
+India,ETL,64,1.9
+India,Data Warehousing,58,1.7
+India,Azure,58,1.7
+India,Business Storytelling,49,1.5
+India,Predictive Modeling,42,1.3
+India,Data Governance,39,1.2
+India,Snowflake,33,1.0
+India,AWS,29,0.9
+India,Google Analytics,28,0.8
+India,Databricks,28,0.8
+India,KPI Reporting,24,0.7
+India,GCP,22,0.7
+India,Git,21,0.6
+India,DAX,21,0.6
+India,Data Cleaning,20,0.6
+India,BigQuery,18,0.5
+India,Spark,17,0.5
+India,Redshift,17,0.5
+India,NLP,17,0.5
+India,Generative AI,16,0.5
+India,Qlik,15,0.5
+India,Looker,15,0.5
+India,SSIS,14,0.4
+India,R,12,0.4
+India,Hadoop,12,0.4
+India,Regression,11,0.3
+India,Power Query,9,0.3
+India,Google Sheets,9,0.3
+India,Looker Studio,7,0.2
+India,NumPy,6,0.2
+India,LLMs,6,0.2
+India,A/B Testing,5,0.2
+India,pandas,4,0.1
+India,dbt,4,0.1
+India,Scikit-learn,3,0.1
+India,Funnel Analysis,3,0.1
+India,Prompt Engineering,2,0.1
+India,Customer Segmentation,1,0.0
+India,Airflow,1,0.0

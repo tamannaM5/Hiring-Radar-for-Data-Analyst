@@ -1,0 +1,58 @@
+skill,category,postings,share_pct,ci_low,ci_high,n_postings
+SQL,Core Analytics,601,18.1,16.8,19.4,3329
+Power BI,BI Tools,454,13.6,12.5,14.8,3329
+Agile,Business Skills,433,13.0,11.9,14.2,3329
+Requirements Gathering,Business Skills,336,10.1,9.1,11.2,3329
+Python,Programming,310,9.3,8.4,10.3,3329
+Excel,Core Analytics,282,8.5,7.6,9.5,3329
+Data Quality,Core Analytics,233,7.0,6.2,7.9,3329
+Tableau,BI Tools,179,5.4,4.7,6.2,3329
+Stakeholder Communication,Business Skills,163,4.9,4.2,5.7,3329
+Jira,Business Skills,160,4.8,4.1,5.6,3329
+Data Visualization,BI Tools,159,4.8,4.1,5.6,3329
+Statistics,Statistics,151,4.5,3.9,5.3,3329
+Machine Learning,AI Analytics,130,3.9,3.3,4.6,3329
+Dashboarding,BI Tools,123,3.7,3.1,4.4,3329
+Data Modeling,Data Engineering,109,3.3,2.7,3.9,3329
+Communication Skills,Business Skills,93,2.8,2.3,3.4,3329
+Forecasting,Statistics,72,2.2,1.7,2.7,3329
+Advanced Excel,Core Analytics,67,2.0,1.6,2.5,3329
+ETL,Data Engineering,64,1.9,1.5,2.4,3329
+Data Warehousing,Data Engineering,58,1.7,1.4,2.2,3329
+Azure,Cloud,58,1.7,1.4,2.2,3329
+Business Storytelling,Business Skills,49,1.5,1.1,1.9,3329
+Predictive Modeling,Statistics,42,1.3,0.9,1.7,3329
+Data Governance,Data Engineering,39,1.2,0.9,1.6,3329
+Snowflake,Data Engineering,33,1.0,0.7,1.4,3329
+AWS,Cloud,29,0.9,0.6,1.2,3329
+Databricks,Data Engineering,28,0.8,0.6,1.2,3329
+Google Analytics,BI Tools,28,0.8,0.6,1.2,3329
+KPI Reporting,Business Skills,24,0.7,0.5,1.1,3329
+GCP,Cloud,22,0.7,0.4,1.0,3329
+Git,Programming,21,0.6,0.4,1.0,3329
+DAX,BI Tools,21,0.6,0.4,1.0,3329
+Data Cleaning,Core Analytics,20,0.6,0.4,0.9,3329
+BigQuery,Data Engineering,18,0.5,0.3,0.9,3329
+Spark,Data Engineering,17,0.5,0.3,0.8,3329
+Redshift,Data Engineering,17,0.5,0.3,0.8,3329
+NLP,AI Analytics,17,0.5,0.3,0.8,3329
+Generative AI,AI Analytics,16,0.5,0.3,0.8,3329
+Qlik,BI Tools,15,0.5,0.3,0.7,3329
+Looker,BI Tools,15,0.5,0.3,0.7,3329
+SSIS,Data Engineering,14,0.4,0.3,0.7,3329
+Hadoop,Data Engineering,12,0.4,0.2,0.6,3329
+R,Programming,12,0.4,0.2,0.6,3329
+Regression,Statistics,11,0.3,0.2,0.6,3329
+Power Query,BI Tools,9,0.3,0.1,0.5,3329
+Google Sheets,Core Analytics,9,0.3,0.1,0.5,3329
+Looker Studio,BI Tools,7,0.2,0.1,0.4,3329
+LLMs,AI Analytics,6,0.2,0.1,0.4,3329
+NumPy,Programming,6,0.2,0.1,0.4,3329
+A/B Testing,Statistics,5,0.2,0.1,0.4,3329
+pandas,Programming,4,0.1,0.0,0.3,3329
+dbt,Data Engineering,4,0.1,0.0,0.3,3329
+Funnel Analysis,Product Analytics,3,0.1,0.0,0.3,3329
+Scikit-learn,Programming,3,0.1,0.0,0.3,3329
+Prompt Engineering,AI Analytics,2,0.1,0.0,0.2,3329
+Customer Segmentation,Marketing Analytics,1,0.0,0.0,0.2,3329
+Airflow,Data Engineering,1,0.0,0.0,0.2,3329

@@ -1,0 +1,21 @@
+skill_a,skill_b,jobs_together
+Power BI,SQL,187
+Python,SQL,155
+Power BI,Python,119
+Power BI,Tableau,109
+SQL,Tableau,105
+Excel,Power BI,98
+Excel,SQL,88
+Agile,Jira,84
+Data Visualization,Power BI,81
+Data Visualization,SQL,67
+Dashboarding,Power BI,62
+Dashboarding,SQL,52
+SQL,Statistics,50
+Machine Learning,Python,49
+Python,Tableau,49
+Machine Learning,SQL,48
+Power BI,Statistics,44
+Agile,SQL,41
+Data Quality,SQL,41
+Requirements Gathering,SQL,40

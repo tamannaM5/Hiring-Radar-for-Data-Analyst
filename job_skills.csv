@@ -1,0 +1,4816 @@
+job_id,skill,category
+1,Dashboarding,BI Tools
+1,Data Visualization,BI Tools
+1,Snowflake,Data Engineering
+1,Tableau,BI Tools
+3,Power BI,BI Tools
+3,Python,Programming
+3,Qlik,BI Tools
+3,Tableau,BI Tools
+4,Dashboarding,BI Tools
+4,Machine Learning,AI Analytics
+4,Python,Programming
+4,SQL,Core Analytics
+5,Excel,Core Analytics
+5,Machine Learning,AI Analytics
+6,Agile,Business Skills
+6,Generative AI,AI Analytics
+7,Azure,Cloud
+7,ETL,Data Engineering
+7,Power BI,BI Tools
+8,Azure,Cloud
+8,Generative AI,AI Analytics
+11,Machine Learning,AI Analytics
+12,Advanced Excel,Core Analytics
+12,SQL,Core Analytics
+13,Power BI,BI Tools
+13,SQL,Core Analytics
+14,Agile,Business Skills
+14,Jira,Business Skills
+15,Machine Learning,AI Analytics
+15,Python,Programming
+16,Data Quality,Core Analytics
+18,Agile,Business Skills
+18,Machine Learning,AI Analytics
+19,Jira,Business Skills
+20,SQL,Core Analytics
+21,Excel,Core Analytics
+23,Agile,Business Skills
+24,Python,Programming
+24,SQL,Core Analytics
+25,AWS,Cloud
+25,Forecasting,Statistics
+25,Google Sheets,Core Analytics
+25,Looker,BI Tools
+25,Power BI,BI Tools
+27,Excel,Core Analytics
+29,Requirements Gathering,Business Skills
+30,Data Visualization,BI Tools
+34,A/B Testing,Statistics
+35,Communication Skills,Business Skills
+35,Stakeholder Communication,Business Skills
+36,Agile,Business Skills
+37,Statistics,Statistics
+38,SQL,Core Analytics
+39,Git,Programming
+39,SQL,Core Analytics
+40,Git,Programming
+42,Agile,Business Skills
+42,Jira,Business Skills
+43,Agile,Business Skills
+44,Excel,Core Analytics
+45,Machine Learning,AI Analytics
+46,Data Warehousing,Data Engineering
+46,Power BI,BI Tools
+47,Data Quality,Core Analytics
+47,Excel,Core Analytics
+47,Jira,Business Skills
+47,Machine Learning,AI Analytics
+48,Python,Programming
+49,Machine Learning,AI Analytics
+53,Agile,Business Skills
+54,Machine Learning,AI Analytics
+54,NLP,AI Analytics
+56,Excel,Core Analytics
+56,Jira,Business Skills
+56,Power BI,BI Tools
+56,Requirements Gathering,Business Skills
+58,Requirements Gathering,Business Skills
+58,SQL,Core Analytics
+60,Databricks,Data Engineering
+61,Communication Skills,Business Skills
+61,Machine Learning,AI Analytics
+61,Python,Programming
+64,Data Cleaning,Core Analytics
+64,Data Governance,Data Engineering
+64,Data Quality,Core Analytics
+64,Machine Learning,AI Analytics
+64,NLP,AI Analytics
+64,Python,Programming
+66,Advanced Excel,Core Analytics
+66,Data Visualization,BI Tools
+66,Machine Learning,AI Analytics
+66,Predictive Modeling,Statistics
+66,Python,Programming
+66,SQL,Core Analytics
+66,Tableau,BI Tools
+67,Agile,Business Skills
+70,Data Cleaning,Core Analytics
+70,Power BI,BI Tools
+70,Python,Programming
+70,SQL,Core Analytics
+71,AWS,Cloud
+71,Python,Programming
+71,SQL,Core Analytics
+71,Scikit-learn,Programming
+73,Data Modeling,Data Engineering
+73,Python,Programming
+75,Data Modeling,Data Engineering
+75,Python,Programming
+77,Excel,Core Analytics
+78,Power BI,BI Tools
+78,SQL,Core Analytics
+78,Statistics,Statistics
+79,Python,Programming
+79,SQL,Core Analytics
+80,Python,Programming
+80,SQL,Core Analytics
+81,Agile,Business Skills
+82,Stakeholder Communication,Business Skills
+83,Advanced Excel,Core Analytics
+84,Business Storytelling,Business Skills
+84,Communication Skills,Business Skills
+84,Excel,Core Analytics
+84,Power BI,BI Tools
+86,Data Modeling,Data Engineering
+86,Data Quality,Core Analytics
+86,Machine Learning,AI Analytics
+86,NLP,AI Analytics
+86,Python,Programming
+86,SQL,Core Analytics
+86,Statistics,Statistics
+88,Machine Learning,AI Analytics
+88,Power BI,BI Tools
+88,Python,Programming
+88,Statistics,Statistics
+89,Power BI,BI Tools
+89,Python,Programming
+89,SQL,Core Analytics
+89,Statistics,Statistics
+89,Tableau,BI Tools
+90,Dashboarding,BI Tools
+90,Excel,Core Analytics
+90,Python,Programming
+90,Tableau,BI Tools
+93,Data Modeling,Data Engineering
+93,Python,Programming
+95,Machine Learning,AI Analytics
+95,Python,Programming
+95,Regression,Statistics
+95,SQL,Core Analytics
+95,Statistics,Statistics
+96,Data Modeling,Data Engineering
+96,Python,Programming
+97,Power BI,BI Tools
+97,Statistics,Statistics
+97,Tableau,BI Tools
+99,Python,Programming
+101,Communication Skills,Business Skills
+102,Data Quality,Core Analytics
+102,SSIS,Data Engineering
+103,Agile,Business Skills
+105,Python,Programming
+107,Data Warehousing,Data Engineering
+107,Machine Learning,AI Analytics
+107,Python,Programming
+108,Power BI,BI Tools
+109,Power BI,BI Tools
+109,SQL,Core Analytics
+109,Tableau,BI Tools
+110,Python,Programming
+110,SQL,Core Analytics
+111,Agile,Business Skills
+111,Power BI,BI Tools
+113,Agile,Business Skills
+114,Databricks,Data Engineering
+115,Jira,Business Skills
+116,Data Warehousing,Data Engineering
+116,ETL,Data Engineering
+117,Data Warehousing,Data Engineering
+117,ETL,Data Engineering
+118,Data Quality,Core Analytics
+119,Stakeholder Communication,Business Skills
+119,Statistics,Statistics
+119,Tableau,BI Tools
+120,Data Modeling,Data Engineering
+120,Power BI,BI Tools
+120,SQL,Core Analytics
+121,Data Quality,Core Analytics
+122,BigQuery,Data Engineering
+122,Dashboarding,BI Tools
+122,Data Modeling,Data Engineering
+122,Google Analytics,BI Tools
+122,KPI Reporting,Business Skills
+122,Looker,BI Tools
+122,Python,Programming
+122,SQL,Core Analytics
+122,Tableau,BI Tools
+123,Azure,Cloud
+123,DAX,BI Tools
+123,Dashboarding,BI Tools
+123,Data Modeling,Data Engineering
+123,ETL,Data Engineering
+123,Excel,Core Analytics
+123,Power BI,BI Tools
+123,SQL,Core Analytics
+124,Data Governance,Data Engineering
+124,Data Quality,Core Analytics
+124,ETL,Data Engineering
+124,Power BI,BI Tools
+124,SQL,Core Analytics
+124,Tableau,BI Tools
+125,Data Modeling,Data Engineering
+125,Data Quality,Core Analytics
+125,Tableau,BI Tools
+130,Communication Skills,Business Skills
+132,Excel,Core Analytics
+132,Power BI,BI Tools
+132,SQL,Core Analytics
+133,Jira,Business Skills
+137,SQL,Core Analytics
+139,Excel,Core Analytics
+139,SQL,Core Analytics
+140,Hadoop,Data Engineering
+142,Hadoop,Data Engineering
+143,Dashboarding,BI Tools
+143,Power BI,BI Tools
+143,SQL,Core Analytics
+143,Tableau,BI Tools
+144,Data Quality,Core Analytics
+144,Excel,Core Analytics
+144,Google Sheets,Core Analytics
+145,Agile,Business Skills
+146,Machine Learning,AI Analytics
+147,Agile,Business Skills
+148,Agile,Business Skills
+149,Agile,Business Skills
+149,SQL,Core Analytics
+150,Business Storytelling,Business Skills
+150,Excel,Core Analytics
+150,Statistics,Statistics
+151,Requirements Gathering,Business Skills
+153,Business Storytelling,Business Skills
+155,Agile,Business Skills
+156,Power BI,BI Tools
+156,Requirements Gathering,Business Skills
+159,Jira,Business Skills
+159,Power BI,BI Tools
+159,Tableau,BI Tools
+162,Requirements Gathering,Business Skills
+162,Stakeholder Communication,Business Skills
+163,Agile,Business Skills
+163,Data Warehousing,Data Engineering
+163,Power BI,BI Tools
+163,Requirements Gathering,Business Skills
+165,Agile,Business Skills
+165,Data Visualization,BI Tools
+166,Agile,Business Skills
+166,Jira,Business Skills
+167,Excel,Core Analytics
+169,Agile,Business Skills
+170,Requirements Gathering,Business Skills
+172,Agile,Business Skills
+172,Requirements Gathering,Business Skills
+173,Excel,Core Analytics
+173,Jira,Business Skills
+173,SQL,Core Analytics
+174,Requirements Gathering,Business Skills
+175,Communication Skills,Business Skills
+176,Jira,Business Skills
+177,Requirements Gathering,Business Skills
+179,Requirements Gathering,Business Skills
+182,Requirements Gathering,Business Skills
+185,Agile,Business Skills
+185,Azure,Cloud
+185,Jira,Business Skills
+185,Requirements Gathering,Business Skills
+187,Requirements Gathering,Business Skills
+188,SQL,Core Analytics
+189,Agile,Business Skills
+189,Jira,Business Skills
+189,Stakeholder Communication,Business Skills
+195,Agile,Business Skills
+195,Requirements Gathering,Business Skills
+197,Communication Skills,Business Skills
+197,Excel,Core Analytics
+197,Requirements Gathering,Business Skills
+197,SQL,Core Analytics
+199,Requirements Gathering,Business Skills
+200,Requirements Gathering,Business Skills
+201,Agile,Business Skills
+204,Communication Skills,Business Skills
+206,Advanced Excel,Core Analytics
+206,Data Quality,Core Analytics
+206,Excel,Core Analytics
+207,Requirements Gathering,Business Skills
+209,Python,Programming
+212,Data Modeling,Data Engineering
+212,Data Visualization,BI Tools
+217,Requirements Gathering,Business Skills
+219,Agile,Business Skills
+220,Agile,Business Skills
+220,Jira,Business Skills
+221,Stakeholder Communication,Business Skills
+226,Advanced Excel,Core Analytics
+226,Excel,Core Analytics
+226,Power BI,BI Tools
+226,Python,Programming
+226,Requirements Gathering,Business Skills
+226,SQL,Core Analytics
+227,Python,Programming
+227,SQL,Core Analytics
+228,Dashboarding,BI Tools
+228,Tableau,BI Tools
+229,Statistics,Statistics
+230,Agile,Business Skills
+230,Stakeholder Communication,Business Skills
+231,Agile,Business Skills
+231,KPI Reporting,Business Skills
+232,Stakeholder Communication,Business Skills
+232,Statistics,Statistics
+233,Communication Skills,Business Skills
+233,Stakeholder Communication,Business Skills
+234,Agile,Business Skills
+234,Requirements Gathering,Business Skills
+235,Requirements Gathering,Business Skills
+235,Stakeholder Communication,Business Skills
+236,Python,Programming
+236,SQL,Core Analytics
+237,Power BI,BI Tools
+237,SQL,Core Analytics
+237,Tableau,BI Tools
+238,Excel,Core Analytics
+238,Statistics,Statistics
+241,Data Visualization,BI Tools
+241,Excel,Core Analytics
+241,Jira,Business Skills
+241,Stakeholder Communication,Business Skills
+243,Data Modeling,Data Engineering
+243,Data Warehousing,Data Engineering
+243,Power BI,BI Tools
+243,SQL,Core Analytics
+245,Requirements Gathering,Business Skills
+248,SQL,Core Analytics
+250,Agile,Business Skills
+253,Agile,Business Skills
+254,Agile,Business Skills
+256,Excel,Core Analytics
+256,Jira,Business Skills
+256,Tableau,BI Tools
+259,Requirements Gathering,Business Skills
+259,SQL,Core Analytics
+260,Data Quality,Core Analytics
+261,Requirements Gathering,Business Skills
+265,Agile,Business Skills
+267,Requirements Gathering,Business Skills
+268,Requirements Gathering,Business Skills
+270,Agile,Business Skills
+270,Jira,Business Skills
+273,Agile,Business Skills
+273,Requirements Gathering,Business Skills
+275,Requirements Gathering,Business Skills
+277,Power BI,BI Tools
+278,Data Visualization,BI Tools
+279,Agile,Business Skills
+280,Excel,Core Analytics
+280,Power BI,BI Tools
+280,Tableau,BI Tools
+281,Agile,Business Skills
+282,Jira,Business Skills
+283,Requirements Gathering,Business Skills
+285,Excel,Core Analytics
+285,Power BI,BI Tools
+288,Power BI,BI Tools
+289,Requirements Gathering,Business Skills
+289,Stakeholder Communication,Business Skills
+290,Requirements Gathering,Business Skills
+291,Agile,Business Skills
+292,Agile,Business Skills
+293,Communication Skills,Business Skills
+296,Excel,Core Analytics
+297,Jira,Business Skills
+301,Agile,Business Skills
+302,Requirements Gathering,Business Skills
+304,Requirements Gathering,Business Skills
+305,Agile,Business Skills
+308,Python,Programming
+310,Requirements Gathering,Business Skills
+311,Power BI,BI Tools
+314,Agile,Business Skills
+314,Git,Programming
+316,Stakeholder Communication,Business Skills
+318,Stakeholder Communication,Business Skills
+319,Predictive Modeling,Statistics
+319,SQL,Core Analytics
+319,Tableau,BI Tools
+320,Requirements Gathering,Business Skills
+321,Jira,Business Skills
+322,Agile,Business Skills
+323,Business Storytelling,Business Skills
+323,Dashboarding,BI Tools
+323,Power BI,BI Tools
+324,Business Storytelling,Business Skills
+324,Dashboarding,BI Tools
+324,Power BI,BI Tools
+324,Python,Programming
+324,Requirements Gathering,Business Skills
+325,Agile,Business Skills
+325,Jira,Business Skills
+327,Agile,Business Skills
+327,Jira,Business Skills
+329,Jira,Business Skills
+329,Requirements Gathering,Business Skills
+330,Forecasting,Statistics
+331,Agile,Business Skills
+334,Excel,Core Analytics
+335,Data Quality,Core Analytics
+335,Power BI,BI Tools
+336,Communication Skills,Business Skills
+336,Data Visualization,BI Tools
+336,Google Sheets,Core Analytics
+336,Power BI,BI Tools
+336,SQL,Core Analytics
+336,Tableau,BI Tools
+337,Excel,Core Analytics
+337,Python,Programming
+337,SQL,Core Analytics
+337,Statistics,Statistics
+337,Tableau,BI Tools
+338,Agile,Business Skills
+339,Advanced Excel,Core Analytics
+339,Power BI,BI Tools
+340,Agile,Business Skills
+340,Jira,Business Skills
+341,Agile,Business Skills
+341,Requirements Gathering,Business Skills
+341,Stakeholder Communication,Business Skills
+342,Requirements Gathering,Business Skills
+343,Dashboarding,BI Tools
+343,Redshift,Data Engineering
+343,SQL,Core Analytics
+345,Google Sheets,Core Analytics
+346,Stakeholder Communication,Business Skills
+347,Advanced Excel,Core Analytics
+347,Dashboarding,BI Tools
+347,Excel,Core Analytics
+347,Power BI,BI Tools
+349,SQL,Core Analytics
+350,DAX,BI Tools
+350,Power Query,BI Tools
+350,SQL,Core Analytics
+351,Agile,Business Skills
+352,Excel,Core Analytics
+352,Python,Programming
+352,SQL,Core Analytics
+352,Tableau,BI Tools
+353,Agile,Business Skills
+353,Jira,Business Skills
+354,Data Visualization,BI Tools
+354,Power BI,BI Tools
+354,SQL,Core Analytics
+355,Requirements Gathering,Business Skills
+356,Agile,Business Skills
+356,Requirements Gathering,Business Skills
+357,Power BI,BI Tools
+357,Requirements Gathering,Business Skills
+358,Excel,Core Analytics
+358,Tableau,BI Tools
+360,Data Visualization,BI Tools
+360,Stakeholder Communication,Business Skills
+361,Data Cleaning,Core Analytics
+361,Data Visualization,BI Tools
+361,Excel,Core Analytics
+361,Power BI,BI Tools
+361,Python,Programming
+361,SQL,Core Analytics
+361,Spark,Data Engineering
+361,Tableau,BI Tools
+363,Agile,Business Skills
+363,Stakeholder Communication,Business Skills
+365,Python,Programming
+365,Requirements Gathering,Business Skills
+366,Requirements Gathering,Business Skills
+367,Requirements Gathering,Business Skills
+369,Requirements Gathering,Business Skills
+370,Agile,Business Skills
+370,Data Modeling,Data Engineering
+371,Jira,Business Skills
+372,Business Storytelling,Business Skills
+373,Agile,Business Skills
+374,Agile,Business Skills
+374,Jira,Business Skills
+375,Stakeholder Communication,Business Skills
+376,Requirements Gathering,Business Skills
+377,Agile,Business Skills
+378,Python,Programming
+378,Stakeholder Communication,Business Skills
+379,Agile,Business Skills
+381,Requirements Gathering,Business Skills
+382,Communication Skills,Business Skills
+382,Power BI,BI Tools
+382,SQL,Core Analytics
+383,SQL,Core Analytics
+384,Requirements Gathering,Business Skills
+385,Data Visualization,BI Tools
+385,Stakeholder Communication,Business Skills
+386,Data Visualization,BI Tools
+386,Stakeholder Communication,Business Skills
+387,Requirements Gathering,Business Skills
+388,Data Modeling,Data Engineering
+388,Data Quality,Core Analytics
+388,Data Visualization,BI Tools
+388,Qlik,BI Tools
+388,SQL,Core Analytics
+388,Tableau,BI Tools
+392,Advanced Excel,Core Analytics
+392,Business Storytelling,Business Skills
+392,Requirements Gathering,Business Skills
+393,Data Visualization,BI Tools
+394,Communication Skills,Business Skills
+397,Communication Skills,Business Skills
+397,Data Visualization,BI Tools
+397,Requirements Gathering,Business Skills
+397,Stakeholder Communication,Business Skills
+400,SQL,Core Analytics
+400,Statistics,Statistics
+402,Requirements Gathering,Business Skills
+404,Excel,Core Analytics
+405,Jira,Business Skills
+406,Requirements Gathering,Business Skills
+406,SQL,Core Analytics
+407,Agile,Business Skills
+407,Jira,Business Skills
+410,Agile,Business Skills
+410,SQL,Core Analytics
+411,Agile,Business Skills
+411,Communication Skills,Business Skills
+411,Data Visualization,BI Tools
+411,Power BI,BI Tools
+411,Tableau,BI Tools
+412,Data Visualization,BI Tools
+412,Statistics,Statistics
+415,Agile,Business Skills
+416,Requirements Gathering,Business Skills
+417,Power BI,BI Tools
+417,Tableau,BI Tools
+418,Agile,Business Skills
+420,Azure,Cloud
+420,Snowflake,Data Engineering
+422,Excel,Core Analytics
+422,Requirements Gathering,Business Skills
+423,Agile,Business Skills
+423,Jira,Business Skills
+423,Power BI,BI Tools
+423,Stakeholder Communication,Business Skills
+424,Stakeholder Communication,Business Skills
+427,Requirements Gathering,Business Skills
+427,SQL,Core Analytics
+429,Agile,Business Skills
+430,Requirements Gathering,Business Skills
+431,Excel,Core Analytics
+431,Power BI,BI Tools
+431,SQL,Core Analytics
+432,Power BI,BI Tools
+432,Python,Programming
+432,SQL,Core Analytics
+433,SQL,Core Analytics
+434,Requirements Gathering,Business Skills
+435,SQL,Core Analytics
+436,Looker,BI Tools
+436,Power BI,BI Tools
+436,Tableau,BI Tools
+438,Agile,Business Skills
+438,Communication Skills,Business Skills
+439,GCP,Cloud
+439,Generative AI,AI Analytics
+439,Machine Learning,AI Analytics
+443,Requirements Gathering,Business Skills
+444,Requirements Gathering,Business Skills
+446,Requirements Gathering,Business Skills
+449,Data Quality,Core Analytics
+449,Data Warehousing,Data Engineering
+449,Power BI,BI Tools
+449,Python,Programming
+449,Redshift,Data Engineering
+450,Power BI,BI Tools
+451,Requirements Gathering,Business Skills
+452,Data Quality,Core Analytics
+454,Requirements Gathering,Business Skills
+455,SQL,Core Analytics
+456,Excel,Core Analytics
+456,SQL,Core Analytics
+457,Communication Skills,Business Skills
+457,Requirements Gathering,Business Skills
+458,Requirements Gathering,Business Skills
+459,Jira,Business Skills
+459,SQL,Core Analytics
+461,Requirements Gathering,Business Skills
+464,Forecasting,Statistics
+465,Jira,Business Skills
+465,SQL,Core Analytics
+466,Requirements Gathering,Business Skills
+471,Requirements Gathering,Business Skills
+473,Azure,Cloud
+473,Communication Skills,Business Skills
+473,Jira,Business Skills
+473,Stakeholder Communication,Business Skills
+474,Dashboarding,BI Tools
+474,Tableau,BI Tools
+475,Jira,Business Skills
+475,Requirements Gathering,Business Skills
+475,SQL,Core Analytics
+476,Agile,Business Skills
+477,Requirements Gathering,Business Skills
+478,A/B Testing,Statistics
+478,KPI Reporting,Business Skills
+478,SQL,Core Analytics
+478,Statistics,Statistics
+478,Tableau,BI Tools
+481,Agile,Business Skills
+481,SQL,Core Analytics
+482,Data Quality,Core Analytics
+483,Requirements Gathering,Business Skills
+485,Data Modeling,Data Engineering
+486,Requirements Gathering,Business Skills
+487,Agile,Business Skills
+487,Requirements Gathering,Business Skills
+488,Excel,Core Analytics
+488,Power BI,BI Tools
+488,Python,Programming
+488,SQL,Core Analytics
+488,Tableau,BI Tools
+489,Statistics,Statistics
+491,Dashboarding,BI Tools
+491,Data Modeling,Data Engineering
+491,SQL,Core Analytics
+492,Agile,Business Skills
+493,Machine Learning,AI Analytics
+493,Requirements Gathering,Business Skills
+493,SQL,Core Analytics
+494,Agile,Business Skills
+496,Requirements Gathering,Business Skills
+498,Requirements Gathering,Business Skills
+499,Communication Skills,Business Skills
+499,Data Visualization,BI Tools
+500,Dashboarding,BI Tools
+500,Excel,Core Analytics
+500,Python,Programming
+500,SQL,Core Analytics
+501,Agile,Business Skills
+501,Jira,Business Skills
+503,Advanced Excel,Core Analytics
+503,Data Quality,Core Analytics
+503,Excel,Core Analytics
+505,Agile,Business Skills
+505,Power BI,BI Tools
+506,Excel,Core Analytics
+506,Stakeholder Communication,Business Skills
+506,Tableau,BI Tools
+507,Excel,Core Analytics
+507,SQL,Core Analytics
+509,Business Storytelling,Business Skills
+510,Excel,Core Analytics
+510,SQL,Core Analytics
+512,Data Visualization,BI Tools
+512,Power BI,BI Tools
+512,Statistics,Statistics
+514,Python,Programming
+517,Data Quality,Core Analytics
+517,Data Visualization,BI Tools
+520,AWS,Cloud
+520,Jira,Business Skills
+520,Power BI,BI Tools
+520,Tableau,BI Tools
+522,Data Modeling,Data Engineering
+522,Data Quality,Core Analytics
+523,Jira,Business Skills
+527,Excel,Core Analytics
+528,Agile,Business Skills
+528,Data Modeling,Data Engineering
+529,Data Visualization,BI Tools
+531,Jira,Business Skills
+533,Data Warehousing,Data Engineering
+533,Forecasting,Statistics
+533,SQL,Core Analytics
+534,Requirements Gathering,Business Skills
+535,Agile,Business Skills
+535,Jira,Business Skills
+537,Forecasting,Statistics
+538,Excel,Core Analytics
+538,SQL,Core Analytics
+538,Statistics,Statistics
+538,Tableau,BI Tools
+541,Agile,Business Skills
+542,Jira,Business Skills
+543,Data Quality,Core Analytics
+543,Requirements Gathering,Business Skills
+543,SQL,Core Analytics
+547,Agile,Business Skills
+548,Agile,Business Skills
+548,Jira,Business Skills
+549,Requirements Gathering,Business Skills
+551,Requirements Gathering,Business Skills
+552,Requirements Gathering,Business Skills
+554,Requirements Gathering,Business Skills
+555,Excel,Core Analytics
+556,Agile,Business Skills
+556,Jira,Business Skills
+557,Power BI,BI Tools
+557,Requirements Gathering,Business Skills
+558,Agile,Business Skills
+558,Requirements Gathering,Business Skills
+559,Requirements Gathering,Business Skills
+562,SQL,Core Analytics
+563,Advanced Excel,Core Analytics
+563,Excel,Core Analytics
+566,Requirements Gathering,Business Skills
+568,Requirements Gathering,Business Skills
+569,Azure,Cloud
+569,Requirements Gathering,Business Skills
+569,Stakeholder Communication,Business Skills
+570,Dashboarding,BI Tools
+570,Excel,Core Analytics
+570,Power BI,BI Tools
+573,Agile,Business Skills
+575,Agile,Business Skills
+577,Agile,Business Skills
+577,Jira,Business Skills
+577,Requirements Gathering,Business Skills
+579,Agile,Business Skills
+580,Business Storytelling,Business Skills
+580,Forecasting,Statistics
+581,Requirements Gathering,Business Skills
+583,Jira,Business Skills
+583,Requirements Gathering,Business Skills
+584,Requirements Gathering,Business Skills
+585,Agile,Business Skills
+586,Excel,Core Analytics
+588,Agile,Business Skills
+588,Data Warehousing,Data Engineering
+588,ETL,Data Engineering
+588,SQL,Core Analytics
+591,Requirements Gathering,Business Skills
+592,Excel,Core Analytics
+600,Agile,Business Skills
+600,Databricks,Data Engineering
+600,Power BI,BI Tools
+600,SQL,Core Analytics
+601,Power BI,BI Tools
+601,Requirements Gathering,Business Skills
+602,Agile,Business Skills
+602,Data Visualization,BI Tools
+605,Requirements Gathering,Business Skills
+607,Requirements Gathering,Business Skills
+608,Stakeholder Communication,Business Skills
+609,Advanced Excel,Core Analytics
+612,Data Quality,Core Analytics
+615,Agile,Business Skills
+616,Excel,Core Analytics
+617,SQL,Core Analytics
+621,Stakeholder Communication,Business Skills
+622,Stakeholder Communication,Business Skills
+623,Business Storytelling,Business Skills
+623,Communication Skills,Business Skills
+624,Machine Learning,AI Analytics
+624,Python,Programming
+624,SQL,Core Analytics
+625,Agile,Business Skills
+628,SQL,Core Analytics
+630,Requirements Gathering,Business Skills
+631,Dashboarding,BI Tools
+633,Power BI,BI Tools
+633,SQL,Core Analytics
+635,Stakeholder Communication,Business Skills
+637,Agile,Business Skills
+638,Requirements Gathering,Business Skills
+642,Jira,Business Skills
+642,Requirements Gathering,Business Skills
+643,SQL,Core Analytics
+645,Requirements Gathering,Business Skills
+649,Agile,Business Skills
+650,Requirements Gathering,Business Skills
+654,Azure,Cloud
+654,Communication Skills,Business Skills
+654,Jira,Business Skills
+654,Stakeholder Communication,Business Skills
+655,Excel,Core Analytics
+655,Stakeholder Communication,Business Skills
+656,Business Storytelling,Business Skills
+656,Requirements Gathering,Business Skills
+657,Agile,Business Skills
+658,Excel,Core Analytics
+658,SQL,Core Analytics
+659,Requirements Gathering,Business Skills
+660,Business Storytelling,Business Skills
+663,Agile,Business Skills
+665,Agile,Business Skills
+665,Azure,Cloud
+665,Jira,Business Skills
+668,Business Storytelling,Business Skills
+670,Agile,Business Skills
+670,Communication Skills,Business Skills
+671,Agile,Business Skills
+673,Agile,Business Skills
+675,Communication Skills,Business Skills
+676,Requirements Gathering,Business Skills
+676,SQL,Core Analytics
+677,Requirements Gathering,Business Skills
+678,SQL,Core Analytics
+679,Data Modeling,Data Engineering
+679,Data Quality,Core Analytics
+680,Agile,Business Skills
+681,Requirements Gathering,Business Skills
+682,Agile,Business Skills
+682,Jira,Business Skills
+683,Data Quality,Core Analytics
+686,Agile,Business Skills
+686,Jira,Business Skills
+687,Jira,Business Skills
+688,Agile,Business Skills
+689,Power BI,BI Tools
+690,Requirements Gathering,Business Skills
+691,Jira,Business Skills
+692,Business Storytelling,Business Skills
+692,Requirements Gathering,Business Skills
+693,Agile,Business Skills
+698,Excel,Core Analytics
+699,Power BI,BI Tools
+699,Requirements Gathering,Business Skills
+701,Requirements Gathering,Business Skills
+701,Stakeholder Communication,Business Skills
+702,Google Analytics,BI Tools
+702,Power BI,BI Tools
+702,Tableau,BI Tools
+703,Requirements Gathering,Business Skills
+704,Dashboarding,BI Tools
+704,Statistics,Statistics
+705,Business Storytelling,Business Skills
+705,Power BI,BI Tools
+706,Power BI,BI Tools
+706,Requirements Gathering,Business Skills
+706,SQL,Core Analytics
+707,Jira,Business Skills
+708,Agile,Business Skills
+708,Jira,Business Skills
+709,Python,Programming
+712,Data Visualization,BI Tools
+715,Agile,Business Skills
+715,Excel,Core Analytics
+716,Agile,Business Skills
+716,Excel,Core Analytics
+716,Requirements Gathering,Business Skills
+717,Agile,Business Skills
+717,Jira,Business Skills
+717,Stakeholder Communication,Business Skills
+720,Data Visualization,BI Tools
+720,Hadoop,Data Engineering
+720,Tableau,BI Tools
+725,Agile,Business Skills
+726,Business Storytelling,Business Skills
+728,Excel,Core Analytics
+729,Data Quality,Core Analytics
+729,Stakeholder Communication,Business Skills
+730,KPI Reporting,Business Skills
+730,Python,Programming
+733,Stakeholder Communication,Business Skills
+734,Agile,Business Skills
+736,Agile,Business Skills
+737,Agile,Business Skills
+737,Excel,Core Analytics
+739,Statistics,Statistics
+742,Requirements Gathering,Business Skills
+743,Requirements Gathering,Business Skills
+749,Excel,Core Analytics
+750,Agile,Business Skills
+750,Requirements Gathering,Business Skills
+751,Communication Skills,Business Skills
+751,Power BI,BI Tools
+751,SQL,Core Analytics
+752,Dashboarding,BI Tools
+752,Python,Programming
+752,SQL,Core Analytics
+754,Requirements Gathering,Business Skills
+756,Agile,Business Skills
+759,Jira,Business Skills
+759,SQL,Core Analytics
+759,Stakeholder Communication,Business Skills
+760,Requirements Gathering,Business Skills
+761,Agile,Business Skills
+761,Communication Skills,Business Skills
+762,Requirements Gathering,Business Skills
+763,Power BI,BI Tools
+763,Requirements Gathering,Business Skills
+766,Data Modeling,Data Engineering
+767,Agile,Business Skills
+768,Google Sheets,Core Analytics
+768,Looker,BI Tools
+768,Power BI,BI Tools
+768,Tableau,BI Tools
+770,Agile,Business Skills
+771,Requirements Gathering,Business Skills
+771,SQL,Core Analytics
+772,Stakeholder Communication,Business Skills
+774,Agile,Business Skills
+774,Data Modeling,Data Engineering
+776,Agile,Business Skills
+778,Communication Skills,Business Skills
+779,Jira,Business Skills
+779,Stakeholder Communication,Business Skills
+780,SQL,Core Analytics
+781,Stakeholder Communication,Business Skills
+783,Agile,Business Skills
+783,Excel,Core Analytics
+784,Agile,Business Skills
+785,Communication Skills,Business Skills
+789,Agile,Business Skills
+789,Business Storytelling,Business Skills
+790,Excel,Core Analytics
+792,Generative AI,AI Analytics
+792,Stakeholder Communication,Business Skills
+795,Requirements Gathering,Business Skills
+797,Excel,Core Analytics
+800,SQL,Core Analytics
+801,Statistics,Statistics
+804,Data Warehousing,Data Engineering
+804,Stakeholder Communication,Business Skills
+805,Requirements Gathering,Business Skills
+806,KPI Reporting,Business Skills
+808,Agile,Business Skills
+808,Data Visualization,BI Tools
+808,Stakeholder Communication,Business Skills
+809,Agile,Business Skills
+809,Data Visualization,BI Tools
+809,Stakeholder Communication,Business Skills
+810,Agile,Business Skills
+810,Power BI,BI Tools
+810,Stakeholder Communication,Business Skills
+811,Communication Skills,Business Skills
+813,Excel,Core Analytics
+816,Data Governance,Data Engineering
+818,Requirements Gathering,Business Skills
+820,Dashboarding,BI Tools
+820,Generative AI,AI Analytics
+821,Agile,Business Skills
+824,Agile,Business Skills
+824,Jira,Business Skills
+825,SQL,Core Analytics
+826,Agile,Business Skills
+826,Data Quality,Core Analytics
+826,Jira,Business Skills
+829,Requirements Gathering,Business Skills
+829,SQL,Core Analytics
+830,Requirements Gathering,Business Skills
+833,Excel,Core Analytics
+833,Statistics,Statistics
+834,Communication Skills,Business Skills
+834,Excel,Core Analytics
+835,SQL,Core Analytics
+836,Power BI,BI Tools
+836,SQL,Core Analytics
+837,Data Visualization,BI Tools
+837,KPI Reporting,Business Skills
+837,Power BI,BI Tools
+838,Agile,Business Skills
+841,Requirements Gathering,Business Skills
+843,Agile,Business Skills
+843,Jira,Business Skills
+843,Stakeholder Communication,Business Skills
+844,Agile,Business Skills
+845,Stakeholder Communication,Business Skills
+847,Communication Skills,Business Skills
+851,Agile,Business Skills
+854,Power BI,BI Tools
+854,SQL,Core Analytics
+855,DAX,BI Tools
+855,Dashboarding,BI Tools
+855,Excel,Core Analytics
+855,Power BI,BI Tools
+855,SQL,Core Analytics
+857,Requirements Gathering,Business Skills
+858,Requirements Gathering,Business Skills
+860,Azure,Cloud
+861,Agile,Business Skills
+861,Jira,Business Skills
+861,Power BI,BI Tools
+861,Stakeholder Communication,Business Skills
+862,Agile,Business Skills
+862,SQL,Core Analytics
+863,Agile,Business Skills
+864,SQL,Core Analytics
+865,Requirements Gathering,Business Skills
+865,SQL,Core Analytics
+867,Agile,Business Skills
+871,Stakeholder Communication,Business Skills
+872,Agile,Business Skills
+873,AWS,Cloud
+873,SQL,Core Analytics
+874,AWS,Cloud
+874,SQL,Core Analytics
+875,AWS,Cloud
+875,SQL,Core Analytics
+876,Agile,Business Skills
+877,Requirements Gathering,Business Skills
+880,Agile,Business Skills
+883,Requirements Gathering,Business Skills
+884,Machine Learning,AI Analytics
+884,NLP,AI Analytics
+884,Power BI,BI Tools
+885,Forecasting,Statistics
+885,Machine Learning,AI Analytics
+885,Predictive Modeling,Statistics
+885,Requirements Gathering,Business Skills
+886,Requirements Gathering,Business Skills
+888,Jira,Business Skills
+889,Agile,Business Skills
+890,Data Quality,Core Analytics
+890,KPI Reporting,Business Skills
+890,Power BI,BI Tools
+890,Requirements Gathering,Business Skills
+890,Stakeholder Communication,Business Skills
+891,KPI Reporting,Business Skills
+891,Requirements Gathering,Business Skills
+892,Agile,Business Skills
+892,Jira,Business Skills
+894,Agile,Business Skills
+896,Agile,Business Skills
+898,Jira,Business Skills
+899,Python,Programming
+903,Agile,Business Skills
+905,Requirements Gathering,Business Skills
+908,Dashboarding,BI Tools
+908,Data Visualization,BI Tools
+908,Excel,Core Analytics
+908,Power BI,BI Tools
+908,SQL,Core Analytics
+909,Git,Programming
+910,Data Quality,Core Analytics
+911,Data Quality,Core Analytics
+912,Excel,Core Analytics
+914,Agile,Business Skills
+914,Data Modeling,Data Engineering
+914,Data Quality,Core Analytics
+915,Excel,Core Analytics
+916,Jira,Business Skills
+916,Stakeholder Communication,Business Skills
+917,SQL,Core Analytics
+918,Requirements Gathering,Business Skills
+919,Jira,Business Skills
+921,Excel,Core Analytics
+921,Google Analytics,BI Tools
+923,Excel,Core Analytics
+923,SQL,Core Analytics
+924,Communication Skills,Business Skills
+926,Agile,Business Skills
+927,SQL,Core Analytics
+928,Python,Programming
+929,Jira,Business Skills
+929,Requirements Gathering,Business Skills
+930,Requirements Gathering,Business Skills
+932,Stakeholder Communication,Business Skills
+933,Requirements Gathering,Business Skills
+934,Google Analytics,BI Tools
+937,Requirements Gathering,Business Skills
+939,Agile,Business Skills
+940,Power BI,BI Tools
+940,Requirements Gathering,Business Skills
+941,Stakeholder Communication,Business Skills
+944,Requirements Gathering,Business Skills
+945,SQL,Core Analytics
+946,Stakeholder Communication,Business Skills
+947,Agile,Business Skills
+947,Jira,Business Skills
+949,Jira,Business Skills
+949,Requirements Gathering,Business Skills
+951,Agile,Business Skills
+951,Stakeholder Communication,Business Skills
+952,Agile,Business Skills
+952,Stakeholder Communication,Business Skills
+953,Stakeholder Communication,Business Skills
+956,Jira,Business Skills
+957,Power BI,BI Tools
+958,Azure,Cloud
+959,Agile,Business Skills
+961,Agile,Business Skills
+961,Data Quality,Core Analytics
+965,Agile,Business Skills
+966,Agile,Business Skills
+967,ETL,Data Engineering
+967,SQL,Core Analytics
+968,SQL,Core Analytics
+969,Stakeholder Communication,Business Skills
+970,Agile,Business Skills
+971,Requirements Gathering,Business Skills
+972,Azure,Cloud
+972,Jira,Business Skills
+972,Power BI,BI Tools
+972,SQL,Core Analytics
+972,Tableau,BI Tools
+973,Requirements Gathering,Business Skills
+976,Agile,Business Skills
+977,Agile,Business Skills
+979,Requirements Gathering,Business Skills
+981,Agile,Business Skills
+981,Data Modeling,Data Engineering
+981,Data Quality,Core Analytics
+983,Agile,Business Skills
+985,Data Visualization,BI Tools
+985,Power BI,BI Tools
+987,Excel,Core Analytics
+987,Jira,Business Skills
+987,SQL,Core Analytics
+990,Jira,Business Skills
+990,Requirements Gathering,Business Skills
+992,Agile,Business Skills
+992,Jira,Business Skills
+992,Stakeholder Communication,Business Skills
+993,Agile,Business Skills
+993,Stakeholder Communication,Business Skills
+994,Data Quality,Core Analytics
+994,SQL,Core Analytics
+994,Stakeholder Communication,Business Skills
+995,Agile,Business Skills
+996,Agile,Business Skills
+999,Excel,Core Analytics
+1001,Agile,Business Skills
+1002,Agile,Business Skills
+1004,Agile,Business Skills
+1005,Jira,Business Skills
+1005,Stakeholder Communication,Business Skills
+1006,Agile,Business Skills
+1006,Requirements Gathering,Business Skills
+1012,Agile,Business Skills
+1012,Jira,Business Skills
+1013,Requirements Gathering,Business Skills
+1014,Stakeholder Communication,Business Skills
+1015,Stakeholder Communication,Business Skills
+1016,Requirements Gathering,Business Skills
+1022,Agile,Business Skills
+1023,Machine Learning,AI Analytics
+1025,Agile,Business Skills
+1025,Jira,Business Skills
+1027,Excel,Core Analytics
+1029,Agile,Business Skills
+1029,Jira,Business Skills
+1032,Agile,Business Skills
+1032,Requirements Gathering,Business Skills
+1032,Stakeholder Communication,Business Skills
+1036,Requirements Gathering,Business Skills
+1037,Agile,Business Skills
+1037,Jira,Business Skills
+1038,Agile,Business Skills
+1038,Requirements Gathering,Business Skills
+1040,Requirements Gathering,Business Skills
+1041,Agile,Business Skills
+1042,Agile,Business Skills
+1042,Requirements Gathering,Business Skills
+1044,Requirements Gathering,Business Skills
+1044,SQL,Core Analytics
+1045,Excel,Core Analytics
+1045,Python,Programming
+1045,SQL,Core Analytics
+1045,Stakeholder Communication,Business Skills
+1046,Requirements Gathering,Business Skills
+1046,SQL,Core Analytics
+1048,Requirements Gathering,Business Skills
+1050,Data Quality,Core Analytics
+1051,Stakeholder Communication,Business Skills
+1052,Data Quality,Core Analytics
+1052,Data Visualization,BI Tools
+1052,Stakeholder Communication,Business Skills
+1053,SQL,Core Analytics
+1057,Agile,Business Skills
+1060,Jira,Business Skills
+1061,Excel,Core Analytics
+1063,Requirements Gathering,Business Skills
+1064,Jira,Business Skills
+1068,Requirements Gathering,Business Skills
+1069,Agile,Business Skills
+1069,Jira,Business Skills
+1070,SQL,Core Analytics
+1072,Agile,Business Skills
+1075,Stakeholder Communication,Business Skills
+1076,Requirements Gathering,Business Skills
+1077,Agile,Business Skills
+1077,Communication Skills,Business Skills
+1077,SQL,Core Analytics
+1079,Requirements Gathering,Business Skills
+1081,Agile,Business Skills
+1081,SQL,Core Analytics
+1083,Data Modeling,Data Engineering
+1083,Data Quality,Core Analytics
+1083,Python,Programming
+1084,Agile,Business Skills
+1084,Communication Skills,Business Skills
+1084,Stakeholder Communication,Business Skills
+1084,Statistics,Statistics
+1086,Agile,Business Skills
+1087,Power BI,BI Tools
+1087,Python,Programming
+1087,Requirements Gathering,Business Skills
+1088,Forecasting,Statistics
+1089,Data Quality,Core Analytics
+1090,Requirements Gathering,Business Skills
+1093,SQL,Core Analytics
+1094,Business Storytelling,Business Skills
+1096,Stakeholder Communication,Business Skills
+1097,SQL,Core Analytics
+1099,Stakeholder Communication,Business Skills
+1100,Data Quality,Core Analytics
+1105,Data Quality,Core Analytics
+1107,Stakeholder Communication,Business Skills
+1110,Data Quality,Core Analytics
+1110,Excel,Core Analytics
+1110,Forecasting,Statistics
+1110,Power BI,BI Tools
+1110,Predictive Modeling,Statistics
+1113,Agile,Business Skills
+1116,Agile,Business Skills
+1116,Jira,Business Skills
+1117,Qlik,BI Tools
+1117,Stakeholder Communication,Business Skills
+1120,Communication Skills,Business Skills
+1120,Python,Programming
+1120,SQL,Core Analytics
+1120,Tableau,BI Tools
+1121,Requirements Gathering,Business Skills
+1123,Requirements Gathering,Business Skills
+1126,Power BI,BI Tools
+1126,Tableau,BI Tools
+1127,Agile,Business Skills
+1128,SQL,Core Analytics
+1129,SQL,Core Analytics
+1130,Requirements Gathering,Business Skills
+1132,Agile,Business Skills
+1132,Requirements Gathering,Business Skills
+1134,Looker,BI Tools
+1134,Power BI,BI Tools
+1134,Python,Programming
+1134,Tableau,BI Tools
+1136,Requirements Gathering,Business Skills
+1137,Agile,Business Skills
+1138,Power BI,BI Tools
+1138,Requirements Gathering,Business Skills
+1138,SQL,Core Analytics
+1139,Power BI,BI Tools
+1139,Statistics,Statistics
+1142,Power BI,BI Tools
+1144,Agile,Business Skills
+1145,Stakeholder Communication,Business Skills
+1146,Stakeholder Communication,Business Skills
+1147,Communication Skills,Business Skills
+1148,Stakeholder Communication,Business Skills
+1149,Dashboarding,BI Tools
+1149,Data Visualization,BI Tools
+1149,Power BI,BI Tools
+1149,Python,Programming
+1153,Power BI,BI Tools
+1154,SQL,Core Analytics
+1155,SQL,Core Analytics
+1156,Requirements Gathering,Business Skills
+1158,Agile,Business Skills
+1159,Data Quality,Core Analytics
+1162,Excel,Core Analytics
+1165,Power BI,BI Tools
+1165,Requirements Gathering,Business Skills
+1166,Excel,Core Analytics
+1166,Power BI,BI Tools
+1167,Agile,Business Skills
+1168,Requirements Gathering,Business Skills
+1170,Stakeholder Communication,Business Skills
+1171,SQL,Core Analytics
+1174,Dashboarding,BI Tools
+1174,Stakeholder Communication,Business Skills
+1176,Excel,Core Analytics
+1177,Communication Skills,Business Skills
+1178,Communication Skills,Business Skills
+1178,Excel,Core Analytics
+1179,Requirements Gathering,Business Skills
+1181,Agile,Business Skills
+1181,Jira,Business Skills
+1183,Communication Skills,Business Skills
+1184,Communication Skills,Business Skills
+1185,Agile,Business Skills
+1186,Agile,Business Skills
+1187,Power BI,BI Tools
+1188,Data Quality,Core Analytics
+1188,SQL,Core Analytics
+1189,Python,Programming
+1189,SQL,Core Analytics
+1190,Agile,Business Skills
+1190,Jira,Business Skills
+1191,Requirements Gathering,Business Skills
+1192,Agile,Business Skills
+1195,Agile,Business Skills
+1197,Data Quality,Core Analytics
+1199,Generative AI,AI Analytics
+1200,Stakeholder Communication,Business Skills
+1201,Excel,Core Analytics
+1201,SQL,Core Analytics
+1204,Requirements Gathering,Business Skills
+1205,Agile,Business Skills
+1205,Data Modeling,Data Engineering
+1205,SQL,Core Analytics
+1207,Jira,Business Skills
+1208,Advanced Excel,Core Analytics
+1209,Azure,Cloud
+1209,Power BI,BI Tools
+1210,Jira,Business Skills
+1211,Agile,Business Skills
+1213,SQL,Core Analytics
+1214,Agile,Business Skills
+1214,Jira,Business Skills
+1214,Power BI,BI Tools
+1214,Tableau,BI Tools
+1215,Jira,Business Skills
+1216,Power BI,BI Tools
+1216,SQL,Core Analytics
+1219,Jira,Business Skills
+1219,SQL,Core Analytics
+1221,Data Modeling,Data Engineering
+1221,Data Quality,Core Analytics
+1221,Forecasting,Statistics
+1222,Requirements Gathering,Business Skills
+1223,SQL,Core Analytics
+1225,Excel,Core Analytics
+1225,Requirements Gathering,Business Skills
+1225,SQL,Core Analytics
+1225,Tableau,BI Tools
+1226,SQL,Core Analytics
+1227,Excel,Core Analytics
+1227,Stakeholder Communication,Business Skills
+1228,Data Quality,Core Analytics
+1228,Requirements Gathering,Business Skills
+1229,Data Governance,Data Engineering
+1229,Data Quality,Core Analytics
+1230,Data Governance,Data Engineering
+1230,Data Quality,Core Analytics
+1231,Requirements Gathering,Business Skills
+1235,Dashboarding,BI Tools
+1236,Requirements Gathering,Business Skills
+1237,SQL,Core Analytics
+1238,Excel,Core Analytics
+1238,Requirements Gathering,Business Skills
+1239,Agile,Business Skills
+1240,Data Warehousing,Data Engineering
+1240,Python,Programming
+1241,Requirements Gathering,Business Skills
+1242,SQL,Core Analytics
+1243,SQL,Core Analytics
+1244,SQL,Core Analytics
+1245,Requirements Gathering,Business Skills
+1247,Requirements Gathering,Business Skills
+1248,Communication Skills,Business Skills
+1250,Agile,Business Skills
+1250,Stakeholder Communication,Business Skills
+1251,Requirements Gathering,Business Skills
+1251,SQL,Core Analytics
+1252,Jira,Business Skills
+1253,Requirements Gathering,Business Skills
+1254,Requirements Gathering,Business Skills
+1255,Excel,Core Analytics
+1256,Excel,Core Analytics
+1258,Communication Skills,Business Skills
+1261,Requirements Gathering,Business Skills
+1266,Agile,Business Skills
+1270,Excel,Core Analytics
+1270,Power BI,BI Tools
+1273,Power BI,BI Tools
+1275,Agile,Business Skills
+1276,Agile,Business Skills
+1276,Requirements Gathering,Business Skills
+1278,Agile,Business Skills
+1278,Jira,Business Skills
+1279,Agile,Business Skills
+1280,Agile,Business Skills
+1280,SQL,Core Analytics
+1282,Jira,Business Skills
+1283,Data Visualization,BI Tools
+1283,Python,Programming
+1283,Requirements Gathering,Business Skills
+1283,SQL,Core Analytics
+1284,Requirements Gathering,Business Skills
+1286,Machine Learning,AI Analytics
+1286,NLP,AI Analytics
+1286,Requirements Gathering,Business Skills
+1287,Agile,Business Skills
+1288,Requirements Gathering,Business Skills
+1290,Data Warehousing,Data Engineering
+1292,Stakeholder Communication,Business Skills
+1295,Forecasting,Statistics
+1295,Machine Learning,AI Analytics
+1295,Stakeholder Communication,Business Skills
+1296,Data Quality,Core Analytics
+1297,Dashboarding,BI Tools
+1297,Power BI,BI Tools
+1297,SQL,Core Analytics
+1298,Data Visualization,BI Tools
+1298,Statistics,Statistics
+1299,Data Quality,Core Analytics
+1299,SQL,Core Analytics
+1299,Snowflake,Data Engineering
+1299,dbt,Data Engineering
+1300,Data Visualization,BI Tools
+1300,Excel,Core Analytics
+1300,Power BI,BI Tools
+1300,Python,Programming
+1300,Tableau,BI Tools
+1301,Forecasting,Statistics
+1301,Machine Learning,AI Analytics
+1301,SQL,Core Analytics
+1302,Data Modeling,Data Engineering
+1302,Predictive Modeling,Statistics
+1310,Advanced Excel,Core Analytics
+1310,Excel,Core Analytics
+1310,Power BI,BI Tools
+1311,Data Quality,Core Analytics
+1311,GCP,Cloud
+1311,Python,Programming
+1311,SQL,Core Analytics
+1312,DAX,BI Tools
+1312,Data Modeling,Data Engineering
+1312,Power BI,BI Tools
+1313,Data Modeling,Data Engineering
+1313,Data Warehousing,Data Engineering
+1314,BigQuery,Data Engineering
+1314,Dashboarding,BI Tools
+1314,Data Visualization,BI Tools
+1314,SQL,Core Analytics
+1315,Dashboarding,BI Tools
+1315,Data Modeling,Data Engineering
+1315,Power BI,BI Tools
+1315,SQL,Core Analytics
+1316,Machine Learning,AI Analytics
+1316,Python,Programming
+1316,SQL,Core Analytics
+1317,Azure,Cloud
+1317,Excel,Core Analytics
+1317,Power BI,BI Tools
+1318,Excel,Core Analytics
+1318,Power BI,BI Tools
+1319,Data Visualization,BI Tools
+1319,SQL,Core Analytics
+1320,Data Warehousing,Data Engineering
+1320,Power BI,BI Tools
+1320,Predictive Modeling,Statistics
+1320,Python,Programming
+1321,Databricks,Data Engineering
+1321,ETL,Data Engineering
+1321,Power BI,BI Tools
+1321,SQL,Core Analytics
+1321,Snowflake,Data Engineering
+1321,Tableau,BI Tools
+1322,Dashboarding,BI Tools
+1322,Data Visualization,BI Tools
+1322,SQL,Core Analytics
+1323,Data Modeling,Data Engineering
+1323,Power BI,BI Tools
+1323,Python,Programming
+1323,SSIS,Data Engineering
+1326,Data Quality,Core Analytics
+1326,Power BI,BI Tools
+1326,Stakeholder Communication,Business Skills
+1327,Power BI,BI Tools
+1327,Qlik,BI Tools
+1332,Dashboarding,BI Tools
+1332,Power BI,BI Tools
+1332,Tableau,BI Tools
+1334,Dashboarding,BI Tools
+1334,Data Quality,Core Analytics
+1334,Power BI,BI Tools
+1334,SQL,Core Analytics
+1335,Power BI,BI Tools
+1336,SSIS,Data Engineering
+1337,DAX,BI Tools
+1337,Dashboarding,BI Tools
+1337,Data Visualization,BI Tools
+1337,Excel,Core Analytics
+1337,Power BI,BI Tools
+1338,Excel,Core Analytics
+1339,Excel,Core Analytics
+1340,Data Governance,Data Engineering
+1340,Data Quality,Core Analytics
+1341,Power BI,BI Tools
+1341,SQL,Core Analytics
+1346,Requirements Gathering,Business Skills
+1348,Agile,Business Skills
+1349,Agile,Business Skills
+1349,Data Quality,Core Analytics
+1349,Jira,Business Skills
+1350,Requirements Gathering,Business Skills
+1351,Communication Skills,Business Skills
+1351,Requirements Gathering,Business Skills
+1352,Communication Skills,Business Skills
+1353,Requirements Gathering,Business Skills
+1353,SQL,Core Analytics
+1356,Requirements Gathering,Business Skills
+1357,Agile,Business Skills
+1359,Azure,Cloud
+1360,Requirements Gathering,Business Skills
+1361,Communication Skills,Business Skills
+1363,Agile,Business Skills
+1365,Agile,Business Skills
+1365,Requirements Gathering,Business Skills
+1366,Data Quality,Core Analytics
+1366,Python,Programming
+1367,Advanced Excel,Core Analytics
+1367,Excel,Core Analytics
+1367,Power BI,BI Tools
+1367,SQL,Core Analytics
+1367,Tableau,BI Tools
+1378,Requirements Gathering,Business Skills
+1379,Excel,Core Analytics
+1379,Python,Programming
+1379,SQL,Core Analytics
+1380,Predictive Modeling,Statistics
+1380,Python,Programming
+1380,SQL,Core Analytics
+1380,Statistics,Statistics
+1384,Requirements Gathering,Business Skills
+1385,Requirements Gathering,Business Skills
+1390,Python,Programming
+1390,SQL,Core Analytics
+1391,Data Modeling,Data Engineering
+1391,dbt,Data Engineering
+1392,Excel,Core Analytics
+1393,Advanced Excel,Core Analytics
+1394,Advanced Excel,Core Analytics
+1396,Agile,Business Skills
+1396,Data Warehousing,Data Engineering
+1396,ETL,Data Engineering
+1396,SQL,Core Analytics
+1397,Agile,Business Skills
+1398,SQL,Core Analytics
+1399,Communication Skills,Business Skills
+1399,Requirements Gathering,Business Skills
+1400,Advanced Excel,Core Analytics
+1400,Excel,Core Analytics
+1400,Power BI,BI Tools
+1401,Requirements Gathering,Business Skills
+1403,Power BI,BI Tools
+1404,Stakeholder Communication,Business Skills
+1405,Agile,Business Skills
+1409,Excel,Core Analytics
+1409,Power BI,BI Tools
+1409,Python,Programming
+1409,SQL,Core Analytics
+1409,Spark,Data Engineering
+1411,Excel,Core Analytics
+1413,Forecasting,Statistics
+1413,SQL,Core Analytics
+1415,Data Quality,Core Analytics
+1416,Jira,Business Skills
+1416,Stakeholder Communication,Business Skills
+1417,Agile,Business Skills
+1417,NLP,AI Analytics
+1419,Data Quality,Core Analytics
+1420,Data Modeling,Data Engineering
+1420,Data Visualization,BI Tools
+1420,Power BI,BI Tools
+1422,Business Storytelling,Business Skills
+1422,Power BI,BI Tools
+1423,Excel,Core Analytics
+1425,Agile,Business Skills
+1425,Data Modeling,Data Engineering
+1425,Data Quality,Core Analytics
+1425,Databricks,Data Engineering
+1428,Agile,Business Skills
+1428,Data Visualization,BI Tools
+1428,Stakeholder Communication,Business Skills
+1429,Azure,Cloud
+1429,Dashboarding,BI Tools
+1429,Power BI,BI Tools
+1429,SQL,Core Analytics
+1429,SSIS,Data Engineering
+1430,Agile,Business Skills
+1431,Data Quality,Core Analytics
+1432,Data Warehousing,Data Engineering
+1432,Requirements Gathering,Business Skills
+1432,SQL,Core Analytics
+1433,Data Quality,Core Analytics
+1434,Power BI,BI Tools
+1434,Python,Programming
+1434,SQL,Core Analytics
+1434,Statistics,Statistics
+1435,Agile,Business Skills
+1435,Data Modeling,Data Engineering
+1435,Data Quality,Core Analytics
+1435,Jira,Business Skills
+1435,Machine Learning,AI Analytics
+1436,Tableau,BI Tools
+1437,Agile,Business Skills
+1437,Data Quality,Core Analytics
+1437,Hadoop,Data Engineering
+1437,Python,Programming
+1437,Spark,Data Engineering
+1438,Excel,Core Analytics
+1438,Power BI,BI Tools
+1439,Data Visualization,BI Tools
+1439,Excel,Core Analytics
+1440,Dashboarding,BI Tools
+1440,Power BI,BI Tools
+1441,Data Quality,Core Analytics
+1441,Data Visualization,BI Tools
+1441,Excel,Core Analytics
+1441,Power BI,BI Tools
+1441,Statistics,Statistics
+1442,Dashboarding,BI Tools
+1442,Data Warehousing,Data Engineering
+1442,Power BI,BI Tools
+1442,Python,Programming
+1442,SQL,Core Analytics
+1443,SQL,Core Analytics
+1444,Data Visualization,BI Tools
+1444,GCP,Cloud
+1444,Hadoop,Data Engineering
+1444,Power BI,BI Tools
+1444,SQL,Core Analytics
+1444,Tableau,BI Tools
+1445,Communication Skills,Business Skills
+1445,Power BI,BI Tools
+1445,Python,Programming
+1445,R,Programming
+1445,Tableau,BI Tools
+1446,NLP,AI Analytics
+1446,Predictive Modeling,Statistics
+1446,Python,Programming
+1447,Power BI,BI Tools
+1447,SQL,Core Analytics
+1447,Tableau,BI Tools
+1448,Data Visualization,BI Tools
+1448,Power BI,BI Tools
+1448,SQL,Core Analytics
+1448,Statistics,Statistics
+1448,Tableau,BI Tools
+1449,Data Cleaning,Core Analytics
+1449,Data Governance,Data Engineering
+1449,Power BI,BI Tools
+1450,Data Quality,Core Analytics
+1450,Excel,Core Analytics
+1450,SQL,Core Analytics
+1451,Excel,Core Analytics
+1451,Power BI,BI Tools
+1451,Python,Programming
+1451,SQL,Core Analytics
+1451,Tableau,BI Tools
+1452,Data Quality,Core Analytics
+1452,Data Visualization,BI Tools
+1452,Power BI,BI Tools
+1452,Statistics,Statistics
+1453,Hadoop,Data Engineering
+1453,Power BI,BI Tools
+1453,Python,Programming
+1453,SQL,Core Analytics
+1454,Excel,Core Analytics
+1454,Power BI,BI Tools
+1454,Statistics,Statistics
+1455,Machine Learning,AI Analytics
+1455,Power BI,BI Tools
+1455,SQL,Core Analytics
+1456,Forecasting,Statistics
+1456,Statistics,Statistics
+1457,Advanced Excel,Core Analytics
+1457,Excel,Core Analytics
+1458,SQL,Core Analytics
+1459,LLMs,AI Analytics
+1460,Communication Skills,Business Skills
+1461,Python,Programming
+1461,SQL,Core Analytics
+1462,Data Governance,Data Engineering
+1462,Power BI,BI Tools
+1462,SQL,Core Analytics
+1462,Tableau,BI Tools
+1463,Dashboarding,BI Tools
+1463,Data Cleaning,Core Analytics
+1463,Data Visualization,BI Tools
+1463,Data Warehousing,Data Engineering
+1463,Excel,Core Analytics
+1463,Power BI,BI Tools
+1463,Python,Programming
+1463,SQL,Core Analytics
+1463,Tableau,BI Tools
+1464,Tableau,BI Tools
+1465,SSIS,Data Engineering
+1466,Predictive Modeling,Statistics
+1466,Python,Programming
+1467,Predictive Modeling,Statistics
+1467,Python,Programming
+1467,R,Programming
+1467,SQL,Core Analytics
+1467,Statistics,Statistics
+1468,Data Visualization,BI Tools
+1468,Excel,Core Analytics
+1468,SQL,Core Analytics
+1470,Tableau,BI Tools
+1471,Data Visualization,BI Tools
+1471,Funnel Analysis,Product Analytics
+1471,Power BI,BI Tools
+1471,SQL,Core Analytics
+1472,Power BI,BI Tools
+1472,SQL,Core Analytics
+1473,Advanced Excel,Core Analytics
+1473,Dashboarding,BI Tools
+1473,Excel,Core Analytics
+1473,Power BI,BI Tools
+1474,Azure,Cloud
+1474,GCP,Cloud
+1474,NumPy,Programming
+1474,SQL,Core Analytics
+1474,pandas,Programming
+1475,Predictive Modeling,Statistics
+1475,Python,Programming
+1475,Statistics,Statistics
+1476,Dashboarding,BI Tools
+1476,Data Visualization,BI Tools
+1476,SQL,Core Analytics
+1476,Statistics,Statistics
+1476,Tableau,BI Tools
+1477,Databricks,Data Engineering
+1477,Python,Programming
+1477,SQL,Core Analytics
+1478,Data Quality,Core Analytics
+1479,Power BI,BI Tools
+1479,Predictive Modeling,Statistics
+1479,Python,Programming
+1480,DAX,BI Tools
+1480,Dashboarding,BI Tools
+1480,Data Visualization,BI Tools
+1480,Power BI,BI Tools
+1480,SQL,Core Analytics
+1480,Tableau,BI Tools
+1481,SQL,Core Analytics
+1482,Excel,Core Analytics
+1482,Google Analytics,BI Tools
+1483,Data Quality,Core Analytics
+1483,Python,Programming
+1484,Excel,Core Analytics
+1484,Python,Programming
+1484,SQL,Core Analytics
+1484,Tableau,BI Tools
+1486,Statistics,Statistics
+1487,Data Quality,Core Analytics
+1487,Google Analytics,BI Tools
+1487,SQL,Core Analytics
+1488,Data Quality,Core Analytics
+1488,SQL,Core Analytics
+1488,Snowflake,Data Engineering
+1489,Stakeholder Communication,Business Skills
+1490,Data Quality,Core Analytics
+1490,Python,Programming
+1490,SQL,Core Analytics
+1491,Power BI,BI Tools
+1491,Statistics,Statistics
+1492,Excel,Core Analytics
+1492,Power BI,BI Tools
+1493,Looker Studio,BI Tools
+1493,Power BI,BI Tools
+1493,SQL,Core Analytics
+1495,Data Visualization,BI Tools
+1495,Machine Learning,AI Analytics
+1495,Power BI,BI Tools
+1495,Python,Programming
+1495,SQL,Core Analytics
+1496,Data Visualization,BI Tools
+1496,Power BI,BI Tools
+1496,SQL,Core Analytics
+1496,Tableau,BI Tools
+1498,SQL,Core Analytics
+1499,Excel,Core Analytics
+1499,Google Analytics,BI Tools
+1500,Power BI,BI Tools
+1500,Regression,Statistics
+1501,Stakeholder Communication,Business Skills
+1502,Excel,Core Analytics
+1502,Power BI,BI Tools
+1503,Azure,Cloud
+1503,Data Quality,Core Analytics
+1503,Databricks,Data Engineering
+1503,ETL,Data Engineering
+1503,Python,Programming
+1503,SQL,Core Analytics
+1504,Communication Skills,Business Skills
+1504,Data Visualization,BI Tools
+1504,Tableau,BI Tools
+1505,Power BI,BI Tools
+1505,Snowflake,Data Engineering
+1505,Tableau,BI Tools
+1506,Power BI,BI Tools
+1506,Python,Programming
+1507,Stakeholder Communication,Business Skills
+1508,ETL,Data Engineering
+1508,Power BI,BI Tools
+1508,SQL,Core Analytics
+1508,Snowflake,Data Engineering
+1508,Tableau,BI Tools
+1510,Data Quality,Core Analytics
+1511,Power BI,BI Tools
+1511,Snowflake,Data Engineering
+1512,Data Visualization,BI Tools
+1512,Power BI,BI Tools
+1512,SQL,Core Analytics
+1513,Power BI,BI Tools
+1513,SQL,Core Analytics
+1514,Data Warehousing,Data Engineering
+1514,SQL,Core Analytics
+1515,Excel,Core Analytics
+1516,Dashboarding,BI Tools
+1517,Agile,Business Skills
+1517,Azure,Cloud
+1519,Agile,Business Skills
+1519,Data Quality,Core Analytics
+1519,SQL,Core Analytics
+1519,Statistics,Statistics
+1519,Tableau,BI Tools
+1520,Data Quality,Core Analytics
+1520,Python,Programming
+1521,Agile,Business Skills
+1521,Communication Skills,Business Skills
+1521,Excel,Core Analytics
+1521,Power BI,BI Tools
+1521,SQL,Core Analytics
+1522,SQL,Core Analytics
+1523,Data Quality,Core Analytics
+1524,Data Governance,Data Engineering
+1526,Excel,Core Analytics
+1526,Google Analytics,BI Tools
+1526,Power BI,BI Tools
+1526,SQL,Core Analytics
+1526,Statistics,Statistics
+1526,Tableau,BI Tools
+1527,Excel,Core Analytics
+1527,Predictive Modeling,Statistics
+1527,SQL,Core Analytics
+1528,Python,Programming
+1529,Power BI,BI Tools
+1529,SQL,Core Analytics
+1529,Tableau,BI Tools
+1530,Dashboarding,BI Tools
+1530,Databricks,Data Engineering
+1530,Looker,BI Tools
+1530,Power BI,BI Tools
+1530,Qlik,BI Tools
+1530,SQL,Core Analytics
+1530,Tableau,BI Tools
+1531,Data Quality,Core Analytics
+1531,Python,Programming
+1532,Azure,Cloud
+1532,DAX,BI Tools
+1532,Dashboarding,BI Tools
+1532,Data Cleaning,Core Analytics
+1532,Power BI,BI Tools
+1532,Power Query,BI Tools
+1532,SQL,Core Analytics
+1533,Dashboarding,BI Tools
+1533,ETL,Data Engineering
+1533,Power BI,BI Tools
+1533,SQL,Core Analytics
+1533,Tableau,BI Tools
+1534,Power BI,BI Tools
+1534,Python,Programming
+1534,SQL,Core Analytics
+1534,Tableau,BI Tools
+1535,AWS,Cloud
+1535,ETL,Data Engineering
+1535,Power BI,BI Tools
+1535,Python,Programming
+1535,SQL,Core Analytics
+1535,Tableau,BI Tools
+1536,Data Quality,Core Analytics
+1536,Machine Learning,AI Analytics
+1536,Power BI,BI Tools
+1537,Advanced Excel,Core Analytics
+1537,Business Storytelling,Business Skills
+1537,Dashboarding,BI Tools
+1538,Power BI,BI Tools
+1538,SQL,Core Analytics
+1538,Tableau,BI Tools
+1539,Communication Skills,Business Skills
+1540,Stakeholder Communication,Business Skills
+1541,Excel,Core Analytics
+1542,Dashboarding,BI Tools
+1542,Power BI,BI Tools
+1542,Predictive Modeling,Statistics
+1542,Python,Programming
+1543,Dashboarding,BI Tools
+1543,Data Visualization,BI Tools
+1543,Excel,Core Analytics
+1544,Dashboarding,BI Tools
+1544,Python,Programming
+1544,SQL,Core Analytics
+1546,Machine Learning,AI Analytics
+1546,Power BI,BI Tools
+1546,Python,Programming
+1546,Statistics,Statistics
+1547,Power BI,BI Tools
+1547,Python,Programming
+1547,SQL,Core Analytics
+1547,Tableau,BI Tools
+1548,Data Quality,Core Analytics
+1548,Git,Programming
+1549,Data Quality,Core Analytics
+1549,Databricks,Data Engineering
+1549,ETL,Data Engineering
+1550,GCP,Cloud
+1550,Git,Programming
+1550,SQL,Core Analytics
+1551,Dashboarding,BI Tools
+1551,Power BI,BI Tools
+1551,Stakeholder Communication,Business Skills
+1552,AWS,Cloud
+1552,ETL,Data Engineering
+1552,Python,Programming
+1552,Redshift,Data Engineering
+1552,SQL,Core Analytics
+1553,Agile,Business Skills
+1553,Data Visualization,BI Tools
+1554,Data Governance,Data Engineering
+1554,Power BI,BI Tools
+1554,SQL,Core Analytics
+1554,SSIS,Data Engineering
+1555,AWS,Cloud
+1555,ETL,Data Engineering
+1555,Excel,Core Analytics
+1555,SQL,Core Analytics
+1555,Snowflake,Data Engineering
+1556,Azure,Cloud
+1556,Data Visualization,BI Tools
+1556,Data Warehousing,Data Engineering
+1556,Databricks,Data Engineering
+1556,Power BI,BI Tools
+1557,Dashboarding,BI Tools
+1557,ETL,Data Engineering
+1557,KPI Reporting,Business Skills
+1557,Power BI,BI Tools
+1557,SQL,Core Analytics
+1557,Tableau,BI Tools
+1558,Data Quality,Core Analytics
+1558,Data Visualization,BI Tools
+1558,Power BI,BI Tools
+1558,Statistics,Statistics
+1559,Advanced Excel,Core Analytics
+1559,Power BI,BI Tools
+1559,Python,Programming
+1559,SQL,Core Analytics
+1560,Data Quality,Core Analytics
+1560,Python,Programming
+1561,Data Visualization,BI Tools
+1561,Power BI,BI Tools
+1561,SQL,Core Analytics
+1561,Tableau,BI Tools
+1562,Data Quality,Core Analytics
+1562,Python,Programming
+1564,Excel,Core Analytics
+1564,Power Query,BI Tools
+1564,SQL,Core Analytics
+1565,Data Modeling,Data Engineering
+1565,Statistics,Statistics
+1566,Power BI,BI Tools
+1566,Python,Programming
+1566,Statistics,Statistics
+1567,Data Quality,Core Analytics
+1568,SQL,Core Analytics
+1569,Data Visualization,BI Tools
+1569,ETL,Data Engineering
+1569,Power BI,BI Tools
+1569,Python,Programming
+1569,Tableau,BI Tools
+1570,Data Visualization,BI Tools
+1570,Excel,Core Analytics
+1571,Communication Skills,Business Skills
+1571,Data Quality,Core Analytics
+1571,Google Analytics,BI Tools
+1572,Data Quality,Core Analytics
+1572,Python,Programming
+1573,Data Visualization,BI Tools
+1573,Power BI,BI Tools
+1573,Python,Programming
+1573,SQL,Core Analytics
+1573,Tableau,BI Tools
+1574,Statistics,Statistics
+1575,Data Quality,Core Analytics
+1576,Data Quality,Core Analytics
+1576,Data Visualization,BI Tools
+1576,Looker,BI Tools
+1576,Power BI,BI Tools
+1576,Python,Programming
+1576,SQL,Core Analytics
+1576,Tableau,BI Tools
+1577,AWS,Cloud
+1577,Agile,Business Skills
+1577,Azure,Cloud
+1577,Databricks,Data Engineering
+1578,ETL,Data Engineering
+1579,Data Governance,Data Engineering
+1579,Data Quality,Core Analytics
+1579,Data Visualization,BI Tools
+1579,Power BI,BI Tools
+1579,SQL,Core Analytics
+1580,SQL,Core Analytics
+1580,SSIS,Data Engineering
+1581,Data Visualization,BI Tools
+1581,Power BI,BI Tools
+1581,Python,Programming
+1581,SQL,Core Analytics
+1582,Python,Programming
+1582,Statistics,Statistics
+1583,BigQuery,Data Engineering
+1583,Data Modeling,Data Engineering
+1583,Data Warehousing,Data Engineering
+1583,Redshift,Data Engineering
+1585,Power BI,BI Tools
+1585,Predictive Modeling,Statistics
+1585,Python,Programming
+1586,Google Analytics,BI Tools
+1586,Power BI,BI Tools
+1586,SQL,Core Analytics
+1586,Tableau,BI Tools
+1587,AWS,Cloud
+1587,BigQuery,Data Engineering
+1587,Redshift,Data Engineering
+1587,SQL,Core Analytics
+1588,Data Visualization,BI Tools
+1588,Python,Programming
+1588,SQL,Core Analytics
+1589,Data Quality,Core Analytics
+1590,Data Visualization,BI Tools
+1590,Power BI,BI Tools
+1591,Dashboarding,BI Tools
+1591,Data Quality,Core Analytics
+1593,SQL,Core Analytics
+1594,Data Visualization,BI Tools
+1594,SQL,Core Analytics
+1595,Data Visualization,BI Tools
+1595,Excel,Core Analytics
+1595,Machine Learning,AI Analytics
+1595,Power BI,BI Tools
+1595,Python,Programming
+1595,SQL,Core Analytics
+1596,Data Quality,Core Analytics
+1597,Data Quality,Core Analytics
+1597,Python,Programming
+1598,Data Quality,Core Analytics
+1598,Power BI,BI Tools
+1599,SQL,Core Analytics
+1600,AWS,Cloud
+1600,Excel,Core Analytics
+1600,Power BI,BI Tools
+1601,Data Visualization,BI Tools
+1601,Machine Learning,AI Analytics
+1601,Power BI,BI Tools
+1601,Python,Programming
+1601,Tableau,BI Tools
+1602,Excel,Core Analytics
+1602,Python,Programming
+1603,Advanced Excel,Core Analytics
+1603,Business Storytelling,Business Skills
+1603,Data Modeling,Data Engineering
+1603,Data Quality,Core Analytics
+1604,Data Modeling,Data Engineering
+1604,Machine Learning,AI Analytics
+1604,SQL,Core Analytics
+1606,Data Visualization,BI Tools
+1606,Excel,Core Analytics
+1608,Data Quality,Core Analytics
+1608,SQL,Core Analytics
+1609,Data Quality,Core Analytics
+1609,Predictive Modeling,Statistics
+1609,Statistics,Statistics
+1610,Data Modeling,Data Engineering
+1610,Statistics,Statistics
+1611,Looker,BI Tools
+1611,Machine Learning,AI Analytics
+1611,NLP,AI Analytics
+1611,Power BI,BI Tools
+1611,Statistics,Statistics
+1612,Data Governance,Data Engineering
+1612,Data Visualization,BI Tools
+1612,Power BI,BI Tools
+1613,Data Quality,Core Analytics
+1613,Machine Learning,AI Analytics
+1613,SQL,Core Analytics
+1615,Excel,Core Analytics
+1616,Data Warehousing,Data Engineering
+1616,SQL,Core Analytics
+1617,Excel,Core Analytics
+1617,Statistics,Statistics
+1618,Data Quality,Core Analytics
+1618,Data Visualization,BI Tools
+1618,Machine Learning,AI Analytics
+1618,Python,Programming
+1618,SQL,Core Analytics
+1618,Statistics,Statistics
+1619,Machine Learning,AI Analytics
+1619,Predictive Modeling,Statistics
+1619,Python,Programming
+1620,Data Visualization,BI Tools
+1620,Machine Learning,AI Analytics
+1620,Power BI,BI Tools
+1620,Statistics,Statistics
+1621,Power BI,BI Tools
+1621,Predictive Modeling,Statistics
+1621,Python,Programming
+1621,SQL,Core Analytics
+1624,Python,Programming
+1624,Statistics,Statistics
+1625,Machine Learning,AI Analytics
+1625,Statistics,Statistics
+1626,Data Visualization,BI Tools
+1626,Power BI,BI Tools
+1626,Stakeholder Communication,Business Skills
+1626,Tableau,BI Tools
+1627,Power BI,BI Tools
+1627,Python,Programming
+1629,Dashboarding,BI Tools
+1629,Machine Learning,AI Analytics
+1629,Predictive Modeling,Statistics
+1629,Python,Programming
+1630,Data Cleaning,Core Analytics
+1630,Excel,Core Analytics
+1630,Power BI,BI Tools
+1630,Tableau,BI Tools
+1631,Data Quality,Core Analytics
+1632,Advanced Excel,Core Analytics
+1633,Machine Learning,AI Analytics
+1633,SQL,Core Analytics
+1633,Statistics,Statistics
+1634,Generative AI,AI Analytics
+1634,Machine Learning,AI Analytics
+1634,Python,Programming
+1635,Data Quality,Core Analytics
+1635,ETL,Data Engineering
+1635,Forecasting,Statistics
+1635,Python,Programming
+1636,Power BI,BI Tools
+1636,Python,Programming
+1637,Agile,Business Skills
+1637,Data Warehousing,Data Engineering
+1638,Data Visualization,BI Tools
+1638,Excel,Core Analytics
+1638,Predictive Modeling,Statistics
+1639,Dashboarding,BI Tools
+1639,Data Visualization,BI Tools
+1639,Python,Programming
+1640,Dashboarding,BI Tools
+1640,Power BI,BI Tools
+1641,Communication Skills,Business Skills
+1641,Dashboarding,BI Tools
+1641,Data Modeling,Data Engineering
+1641,Data Visualization,BI Tools
+1641,Power BI,BI Tools
+1641,Tableau,BI Tools
+1643,SQL,Core Analytics
+1643,Snowflake,Data Engineering
+1643,Tableau,BI Tools
+1644,Power BI,BI Tools
+1645,Power BI,BI Tools
+1645,Python,Programming
+1645,Tableau,BI Tools
+1646,Agile,Business Skills
+1646,SQL,Core Analytics
+1646,Statistics,Statistics
+1648,Data Quality,Core Analytics
+1648,Data Visualization,BI Tools
+1648,SQL,Core Analytics
+1648,Statistics,Statistics
+1650,Excel,Core Analytics
+1650,Power BI,BI Tools
+1650,SQL,Core Analytics
+1651,Data Modeling,Data Engineering
+1651,Python,Programming
+1651,Statistics,Statistics
+1652,DAX,BI Tools
+1652,Data Visualization,BI Tools
+1652,Excel,Core Analytics
+1652,Power BI,BI Tools
+1653,Data Quality,Core Analytics
+1653,SQL,Core Analytics
+1654,Advanced Excel,Core Analytics
+1654,Excel,Core Analytics
+1655,Forecasting,Statistics
+1655,Python,Programming
+1655,SQL,Core Analytics
+1656,ETL,Data Engineering
+1656,SQL,Core Analytics
+1656,Tableau,BI Tools
+1657,Python,Programming
+1658,Dashboarding,BI Tools
+1658,Excel,Core Analytics
+1659,Machine Learning,AI Analytics
+1660,NumPy,Programming
+1660,Power BI,BI Tools
+1660,Python,Programming
+1660,Statistics,Statistics
+1661,Data Warehousing,Data Engineering
+1661,GCP,Cloud
+1661,Git,Programming
+1661,Python,Programming
+1662,Excel,Core Analytics
+1662,SQL,Core Analytics
+1663,Data Governance,Data Engineering
+1664,Data Quality,Core Analytics
+1665,Agile,Business Skills
+1665,Google Analytics,BI Tools
+1665,Machine Learning,AI Analytics
+1665,SQL,Core Analytics
+1666,Azure,Cloud
+1666,Communication Skills,Business Skills
+1666,Jira,Business Skills
+1667,Machine Learning,AI Analytics
+1667,Python,Programming
+1667,SQL,Core Analytics
+1667,Statistics,Statistics
+1668,Excel,Core Analytics
+1669,Data Quality,Core Analytics
+1669,Forecasting,Statistics
+1669,Machine Learning,AI Analytics
+1669,Predictive Modeling,Statistics
+1669,Statistics,Statistics
+1670,Google Analytics,BI Tools
+1671,Agile,Business Skills
+1671,Excel,Core Analytics
+1672,Data Quality,Core Analytics
+1672,Data Warehousing,Data Engineering
+1672,SQL,Core Analytics
+1672,Statistics,Statistics
+1673,Dashboarding,BI Tools
+1673,SQL,Core Analytics
+1674,Data Quality,Core Analytics
+1674,Statistics,Statistics
+1674,Tableau,BI Tools
+1675,Forecasting,Statistics
+1678,Data Visualization,BI Tools
+1678,Statistics,Statistics
+1679,Data Visualization,BI Tools
+1680,Communication Skills,Business Skills
+1680,Power BI,BI Tools
+1680,Statistics,Statistics
+1681,Communication Skills,Business Skills
+1681,ETL,Data Engineering
+1681,Power BI,BI Tools
+1681,SQL,Core Analytics
+1681,Statistics,Statistics
+1683,Data Visualization,BI Tools
+1683,Stakeholder Communication,Business Skills
+1683,Statistics,Statistics
+1684,Excel,Core Analytics
+1684,Google Analytics,BI Tools
+1684,Python,Programming
+1684,SQL,Core Analytics
+1684,Tableau,BI Tools
+1685,Data Modeling,Data Engineering
+1685,Data Quality,Core Analytics
+1686,Data Visualization,BI Tools
+1686,Machine Learning,AI Analytics
+1686,Power BI,BI Tools
+1686,Predictive Modeling,Statistics
+1686,Statistics,Statistics
+1688,Excel,Core Analytics
+1689,Excel,Core Analytics
+1690,Data Visualization,BI Tools
+1690,Funnel Analysis,Product Analytics
+1690,KPI Reporting,Business Skills
+1690,Power BI,BI Tools
+1690,SQL,Core Analytics
+1690,Tableau,BI Tools
+1691,Databricks,Data Engineering
+1691,SQL,Core Analytics
+1691,Snowflake,Data Engineering
+1691,Tableau,BI Tools
+1692,Excel,Core Analytics
+1692,Statistics,Statistics
+1693,Agile,Business Skills
+1693,Data Visualization,BI Tools
+1693,Forecasting,Statistics
+1694,SQL,Core Analytics
+1694,Snowflake,Data Engineering
+1694,Tableau,BI Tools
+1695,Data Cleaning,Core Analytics
+1695,Data Quality,Core Analytics
+1696,Data Quality,Core Analytics
+1697,Agile,Business Skills
+1697,SQL,Core Analytics
+1699,Data Modeling,Data Engineering
+1699,Power BI,BI Tools
+1699,SQL,Core Analytics
+1699,Statistics,Statistics
+1700,Data Visualization,BI Tools
+1700,Machine Learning,AI Analytics
+1700,Power BI,BI Tools
+1700,Statistics,Statistics
+1701,Machine Learning,AI Analytics
+1701,Power BI,BI Tools
+1701,Python,Programming
+1701,R,Programming
+1701,SQL,Core Analytics
+1702,Data Visualization,BI Tools
+1702,Machine Learning,AI Analytics
+1702,Power BI,BI Tools
+1702,Python,Programming
+1702,SQL,Core Analytics
+1702,Statistics,Statistics
+1703,Excel,Core Analytics
+1703,Power BI,BI Tools
+1704,Data Visualization,BI Tools
+1704,SQL,Core Analytics
+1705,Data Visualization,BI Tools
+1705,Power BI,BI Tools
+1705,SQL,Core Analytics
+1705,Tableau,BI Tools
+1706,Data Visualization,BI Tools
+1706,Machine Learning,AI Analytics
+1706,Python,Programming
+1706,SQL,Core Analytics
+1706,Statistics,Statistics
+1709,ETL,Data Engineering
+1709,Python,Programming
+1711,Data Quality,Core Analytics
+1711,Python,Programming
+1712,Data Visualization,BI Tools
+1712,Databricks,Data Engineering
+1712,Machine Learning,AI Analytics
+1712,Power BI,BI Tools
+1713,Machine Learning,AI Analytics
+1713,NLP,AI Analytics
+1713,Power BI,BI Tools
+1713,Python,Programming
+1714,Power BI,BI Tools
+1715,Power BI,BI Tools
+1715,Python,Programming
+1716,Advanced Excel,Core Analytics
+1716,Data Quality,Core Analytics
+1716,Excel,Core Analytics
+1716,Python,Programming
+1717,Data Modeling,Data Engineering
+1717,Data Quality,Core Analytics
+1717,Looker Studio,BI Tools
+1718,SQL,Core Analytics
+1719,Dashboarding,BI Tools
+1719,Requirements Gathering,Business Skills
+1719,SQL,Core Analytics
+1719,Tableau,BI Tools
+1720,Data Visualization,BI Tools
+1720,Python,Programming
+1720,SQL,Core Analytics
+1721,Data Quality,Core Analytics
+1723,Spark,Data Engineering
+1724,Data Warehousing,Data Engineering
+1724,Power BI,BI Tools
+1724,Snowflake,Data Engineering
+1725,Data Quality,Core Analytics
+1725,Data Warehousing,Data Engineering
+1725,Tableau,BI Tools
+1727,Data Governance,Data Engineering
+1727,Data Quality,Core Analytics
+1727,SQL,Core Analytics
+1729,Data Modeling,Data Engineering
+1729,SQL,Core Analytics
+1730,Data Visualization,BI Tools
+1730,Data Warehousing,Data Engineering
+1730,Machine Learning,AI Analytics
+1730,Statistics,Statistics
+1731,Communication Skills,Business Skills
+1733,Data Visualization,BI Tools
+1733,Machine Learning,AI Analytics
+1733,Power BI,BI Tools
+1733,Regression,Statistics
+1733,SQL,Core Analytics
+1733,Statistics,Statistics
+1733,Tableau,BI Tools
+1734,Data Modeling,Data Engineering
+1735,Jira,Business Skills
+1736,Agile,Business Skills
+1736,Data Governance,Data Engineering
+1736,Data Quality,Core Analytics
+1736,Jira,Business Skills
+1736,SQL,Core Analytics
+1737,Excel,Core Analytics
+1737,Power BI,BI Tools
+1737,SQL,Core Analytics
+1738,SQL,Core Analytics
+1739,Data Quality,Core Analytics
+1739,Python,Programming
+1740,Machine Learning,AI Analytics
+1740,Power BI,BI Tools
+1740,Python,Programming
+1741,Data Quality,Core Analytics
+1741,SQL,Core Analytics
+1742,Data Visualization,BI Tools
+1742,Predictive Modeling,Statistics
+1742,Statistics,Statistics
+1743,Advanced Excel,Core Analytics
+1743,Power BI,BI Tools
+1743,SQL,Core Analytics
+1743,Statistics,Statistics
+1743,Tableau,BI Tools
+1744,SQL,Core Analytics
+1744,Statistics,Statistics
+1746,Data Visualization,BI Tools
+1746,SQL,Core Analytics
+1746,Statistics,Statistics
+1747,Advanced Excel,Core Analytics
+1747,Excel,Core Analytics
+1748,Stakeholder Communication,Business Skills
+1749,Data Quality,Core Analytics
+1749,SQL,Core Analytics
+1750,Data Visualization,BI Tools
+1751,Machine Learning,AI Analytics
+1751,SQL,Core Analytics
+1752,Excel,Core Analytics
+1753,Power BI,BI Tools
+1753,SQL,Core Analytics
+1753,Tableau,BI Tools
+1754,Excel,Core Analytics
+1754,Power BI,BI Tools
+1754,SQL,Core Analytics
+1755,Azure,Cloud
+1755,BigQuery,Data Engineering
+1755,ETL,Data Engineering
+1755,Power BI,BI Tools
+1755,Python,Programming
+1755,SQL,Core Analytics
+1756,Machine Learning,AI Analytics
+1756,NumPy,Programming
+1756,Power BI,BI Tools
+1756,Python,Programming
+1756,SQL,Core Analytics
+1756,Tableau,BI Tools
+1757,SQL,Core Analytics
+1760,Databricks,Data Engineering
+1760,Looker,BI Tools
+1760,Machine Learning,AI Analytics
+1760,NLP,AI Analytics
+1760,Power BI,BI Tools
+1760,Python,Programming
+1760,R,Programming
+1760,SQL,Core Analytics
+1760,Tableau,BI Tools
+1761,Forecasting,Statistics
+1762,Data Modeling,Data Engineering
+1762,Data Quality,Core Analytics
+1762,Power BI,BI Tools
+1763,Communication Skills,Business Skills
+1763,Power BI,BI Tools
+1763,Python,Programming
+1763,SQL,Core Analytics
+1763,Stakeholder Communication,Business Skills
+1764,Data Modeling,Data Engineering
+1766,BigQuery,Data Engineering
+1766,Data Quality,Core Analytics
+1767,Business Storytelling,Business Skills
+1767,Machine Learning,AI Analytics
+1767,NumPy,Programming
+1767,Power BI,BI Tools
+1767,Python,Programming
+1768,Azure,Cloud
+1768,Databricks,Data Engineering
+1768,Power BI,BI Tools
+1768,SQL,Core Analytics
+1768,Spark,Data Engineering
+1768,Tableau,BI Tools
+1769,Data Quality,Core Analytics
+1769,Python,Programming
+1770,Data Modeling,Data Engineering
+1770,ETL,Data Engineering
+1774,Power BI,BI Tools
+1774,SQL,Core Analytics
+1775,Machine Learning,AI Analytics
+1775,SQL,Core Analytics
+1776,R,Programming
+1776,SQL,Core Analytics
+1776,Snowflake,Data Engineering
+1777,Advanced Excel,Core Analytics
+1777,Dashboarding,BI Tools
+1777,Excel,Core Analytics
+1777,Power BI,BI Tools
+1778,Advanced Excel,Core Analytics
+1778,Dashboarding,BI Tools
+1778,Excel,Core Analytics
+1778,Power BI,BI Tools
+1779,Azure,Cloud
+1779,Databricks,Data Engineering
+1779,Power BI,BI Tools
+1779,Python,Programming
+1779,SQL,Core Analytics
+1779,Tableau,BI Tools
+1780,DAX,BI Tools
+1780,Dashboarding,BI Tools
+1780,Data Modeling,Data Engineering
+1780,Power BI,BI Tools
+1781,Dashboarding,BI Tools
+1781,Data Visualization,BI Tools
+1781,Excel,Core Analytics
+1781,Power BI,BI Tools
+1782,Advanced Excel,Core Analytics
+1782,Power BI,BI Tools
+1782,Python,Programming
+1783,Agile,Business Skills
+1784,GCP,Cloud
+1784,Machine Learning,AI Analytics
+1784,Qlik,BI Tools
+1784,SQL,Core Analytics
+1784,Tableau,BI Tools
+1785,Data Modeling,Data Engineering
+1785,Python,Programming
+1785,SQL,Core Analytics
+1785,Tableau,BI Tools
+1786,AWS,Cloud
+1786,ETL,Data Engineering
+1786,Power BI,BI Tools
+1786,Python,Programming
+1786,SQL,Core Analytics
+1786,Tableau,BI Tools
+1787,Git,Programming
+1787,KPI Reporting,Business Skills
+1787,Looker,BI Tools
+1787,Power BI,BI Tools
+1787,Tableau,BI Tools
+1788,Data Visualization,BI Tools
+1788,Excel,Core Analytics
+1788,Machine Learning,AI Analytics
+1788,Power BI,BI Tools
+1788,Python,Programming
+1788,R,Programming
+1788,Tableau,BI Tools
+1789,Databricks,Data Engineering
+1789,Power BI,BI Tools
+1789,Redshift,Data Engineering
+1789,Tableau,BI Tools
+1790,Power BI,BI Tools
+1791,Azure,Cloud
+1791,Data Modeling,Data Engineering
+1791,Power BI,BI Tools
+1791,SQL,Core Analytics
+1792,AWS,Cloud
+1792,Machine Learning,AI Analytics
+1792,NLP,AI Analytics
+1793,Data Quality,Core Analytics
+1793,Regression,Statistics
+1794,Data Visualization,BI Tools
+1794,Excel,Core Analytics
+1794,Machine Learning,AI Analytics
+1794,Power BI,BI Tools
+1794,SQL,Core Analytics
+1795,SQL,Core Analytics
+1795,Statistics,Statistics
+1796,Machine Learning,AI Analytics
+1796,SQL,Core Analytics
+1796,Statistics,Statistics
+1797,Machine Learning,AI Analytics
+1797,Statistics,Statistics
+1799,Dashboarding,BI Tools
+1799,Data Governance,Data Engineering
+1799,Data Quality,Core Analytics
+1800,Machine Learning,AI Analytics
+1801,Predictive Modeling,Statistics
+1802,Communication Skills,Business Skills
+1804,Python,Programming
+1804,R,Programming
+1804,SQL,Core Analytics
+1805,Data Warehousing,Data Engineering
+1805,ETL,Data Engineering
+1805,GCP,Cloud
+1805,Power BI,BI Tools
+1805,Tableau,BI Tools
+1807,AWS,Cloud
+1807,BigQuery,Data Engineering
+1807,Redshift,Data Engineering
+1807,SQL,Core Analytics
+1808,Excel,Core Analytics
+1808,Power BI,BI Tools
+1808,SQL,Core Analytics
+1808,Tableau,BI Tools
+1809,SQL,Core Analytics
+1809,Stakeholder Communication,Business Skills
+1811,Power BI,BI Tools
+1812,Data Quality,Core Analytics
+1812,Machine Learning,AI Analytics
+1812,SQL,Core Analytics
+1813,Power BI,BI Tools
+1813,SQL,Core Analytics
+1813,Stakeholder Communication,Business Skills
+1814,Azure,Cloud
+1814,Python,Programming
+1814,Spark,Data Engineering
+1815,Python,Programming
+1815,SQL,Core Analytics
+1816,Data Modeling,Data Engineering
+1816,Machine Learning,AI Analytics
+1816,SQL,Core Analytics
+1817,Excel,Core Analytics
+1817,Power BI,BI Tools
+1819,DAX,BI Tools
+1819,Data Visualization,BI Tools
+1819,Excel,Core Analytics
+1819,Power BI,BI Tools
+1819,Power Query,BI Tools
+1819,SQL,Core Analytics
+1820,Excel,Core Analytics
+1820,KPI Reporting,Business Skills
+1820,Power BI,BI Tools
+1820,SQL,Core Analytics
+1820,Tableau,BI Tools
+1820,pandas,Programming
+1821,Data Warehousing,Data Engineering
+1821,Power BI,BI Tools
+1821,Python,Programming
+1821,SQL,Core Analytics
+1821,Statistics,Statistics
+1822,Data Modeling,Data Engineering
+1823,Azure,Cloud
+1823,Databricks,Data Engineering
+1823,NLP,AI Analytics
+1823,Power BI,BI Tools
+1823,Python,Programming
+1823,Snowflake,Data Engineering
+1824,Excel,Core Analytics
+1824,Power BI,BI Tools
+1825,Forecasting,Statistics
+1826,Data Modeling,Data Engineering
+1826,SQL,Core Analytics
+1827,SQL,Core Analytics
+1828,BigQuery,Data Engineering
+1829,Dashboarding,BI Tools
+1829,Looker,BI Tools
+1829,Python,Programming
+1829,SQL,Core Analytics
+1829,Tableau,BI Tools
+1830,Excel,Core Analytics
+1831,Databricks,Data Engineering
+1831,ETL,Data Engineering
+1831,Python,Programming
+1831,SQL,Core Analytics
+1831,Snowflake,Data Engineering
+1831,Spark,Data Engineering
+1832,Data Governance,Data Engineering
+1832,SQL,Core Analytics
+1833,Generative AI,AI Analytics
+1833,Machine Learning,AI Analytics
+1833,NLP,AI Analytics
+1833,Python,Programming
+1833,pandas,Programming
+1834,Data Cleaning,Core Analytics
+1834,ETL,Data Engineering
+1834,SQL,Core Analytics
+1835,Data Modeling,Data Engineering
+1835,Power BI,BI Tools
+1835,Qlik,BI Tools
+1835,Tableau,BI Tools
+1836,Data Governance,Data Engineering
+1836,Data Modeling,Data Engineering
+1836,Data Quality,Core Analytics
+1837,Dashboarding,BI Tools
+1837,SQL,Core Analytics
+1838,BigQuery,Data Engineering
+1838,ETL,Data Engineering
+1838,Looker Studio,BI Tools
+1838,Power BI,BI Tools
+1838,Tableau,BI Tools
+1839,Data Visualization,BI Tools
+1839,Forecasting,Statistics
+1839,Statistics,Statistics
+1840,Machine Learning,AI Analytics
+1841,Python,Programming
+1841,Statistics,Statistics
+1842,Data Visualization,BI Tools
+1842,Power BI,BI Tools
+1842,Python,Programming
+1842,SQL,Core Analytics
+1842,Tableau,BI Tools
+1843,Data Cleaning,Core Analytics
+1844,Power BI,BI Tools
+1845,Power BI,BI Tools
+1845,Prompt Engineering,AI Analytics
+1845,Python,Programming
+1845,SQL,Core Analytics
+1846,Agile,Business Skills
+1846,BigQuery,Data Engineering
+1846,SQL,Core Analytics
+1846,Tableau,BI Tools
+1847,Data Modeling,Data Engineering
+1848,Communication Skills,Business Skills
+1848,Data Governance,Data Engineering
+1848,Data Warehousing,Data Engineering
+1848,SQL,Core Analytics
+1849,AWS,Cloud
+1849,Git,Programming
+1849,Redshift,Data Engineering
+1849,SQL,Core Analytics
+1851,Data Quality,Core Analytics
+1851,Python,Programming
+1852,Dashboarding,BI Tools
+1852,Data Visualization,BI Tools
+1852,Tableau,BI Tools
+1853,Data Visualization,BI Tools
+1853,Machine Learning,AI Analytics
+1853,Stakeholder Communication,Business Skills
+1857,Data Cleaning,Core Analytics
+1857,Excel,Core Analytics
+1857,Power BI,BI Tools
+1857,Tableau,BI Tools
+1858,Data Modeling,Data Engineering
+1858,SQL,Core Analytics
+1858,Statistics,Statistics
+1860,Predictive Modeling,Statistics
+1860,SQL,Core Analytics
+1862,Data Quality,Core Analytics
+1862,SQL,Core Analytics
+1863,ETL,Data Engineering
+1864,Agile,Business Skills
+1866,SSIS,Data Engineering
+1867,Data Visualization,BI Tools
+1867,Power BI,BI Tools
+1867,SQL,Core Analytics
+1868,Python,Programming
+1868,SQL,Core Analytics
+1869,Data Modeling,Data Engineering
+1869,Data Quality,Core Analytics
+1869,Stakeholder Communication,Business Skills
+1869,Statistics,Statistics
+1870,Looker,BI Tools
+1870,Power BI,BI Tools
+1870,Redshift,Data Engineering
+1870,SQL,Core Analytics
+1870,Snowflake,Data Engineering
+1870,Tableau,BI Tools
+1871,SQL,Core Analytics
+1872,Azure,Cloud
+1872,Business Storytelling,Business Skills
+1872,Dashboarding,BI Tools
+1872,Power BI,BI Tools
+1872,Spark,Data Engineering
+1872,Statistics,Statistics
+1873,Excel,Core Analytics
+1873,Python,Programming
+1873,Regression,Statistics
+1873,SQL,Core Analytics
+1874,Forecasting,Statistics
+1875,Forecasting,Statistics
+1876,BigQuery,Data Engineering
+1876,Google Analytics,BI Tools
+1876,Power BI,BI Tools
+1876,Tableau,BI Tools
+1878,DAX,BI Tools
+1878,Data Modeling,Data Engineering
+1878,Power BI,BI Tools
+1878,SQL,Core Analytics
+1880,Data Quality,Core Analytics
+1880,SQL,Core Analytics
+1881,Excel,Core Analytics
+1881,Power BI,BI Tools
+1881,Statistics,Statistics
+1882,Data Quality,Core Analytics
+1882,Excel,Core Analytics
+1882,Python,Programming
+1884,ETL,Data Engineering
+1884,Generative AI,AI Analytics
+1884,KPI Reporting,Business Skills
+1884,Python,Programming
+1884,SQL,Core Analytics
+1884,Tableau,BI Tools
+1885,Machine Learning,AI Analytics
+1885,Predictive Modeling,Statistics
+1885,Qlik,BI Tools
+1885,Statistics,Statistics
+1886,Advanced Excel,Core Analytics
+1887,Dashboarding,BI Tools
+1887,Excel,Core Analytics
+1887,Power BI,BI Tools
+1887,Python,Programming
+1887,SQL,Core Analytics
+1887,Tableau,BI Tools
+1888,ETL,Data Engineering
+1888,Forecasting,Statistics
+1888,Python,Programming
+1889,GCP,Cloud
+1889,SQL,Core Analytics
+1890,Jira,Business Skills
+1890,SQL,Core Analytics
+1890,Tableau,BI Tools
+1891,Agile,Business Skills
+1891,Tableau,BI Tools
+1892,Data Governance,Data Engineering
+1892,Data Quality,Core Analytics
+1892,Excel,Core Analytics
+1893,Data Quality,Core Analytics
+1893,Hadoop,Data Engineering
+1893,Python,Programming
+1894,Machine Learning,AI Analytics
+1894,SQL,Core Analytics
+1895,Stakeholder Communication,Business Skills
+1896,Data Modeling,Data Engineering
+1896,Data Quality,Core Analytics
+1896,Data Warehousing,Data Engineering
+1896,ETL,Data Engineering
+1897,Data Visualization,BI Tools
+1897,Power BI,BI Tools
+1897,SQL,Core Analytics
+1897,Statistics,Statistics
+1897,Tableau,BI Tools
+1898,ETL,Data Engineering
+1898,Power BI,BI Tools
+1898,Python,Programming
+1898,SQL,Core Analytics
+1898,Tableau,BI Tools
+1899,Data Quality,Core Analytics
+1899,KPI Reporting,Business Skills
+1901,Data Quality,Core Analytics
+1901,Machine Learning,AI Analytics
+1903,Predictive Modeling,Statistics
+1903,Python,Programming
+1903,SQL,Core Analytics
+1903,Statistics,Statistics
+1904,DAX,BI Tools
+1904,Dashboarding,BI Tools
+1904,ETL,Data Engineering
+1904,Power BI,BI Tools
+1904,Power Query,BI Tools
+1904,SQL,Core Analytics
+1905,DAX,BI Tools
+1905,Power BI,BI Tools
+1905,SQL,Core Analytics
+1906,Agile,Business Skills
+1906,ETL,Data Engineering
+1906,Jira,Business Skills
+1906,SQL,Core Analytics
+1907,Excel,Core Analytics
+1908,AWS,Cloud
+1908,Communication Skills,Business Skills
+1908,SQL,Core Analytics
+1910,Excel,Core Analytics
+1910,SQL,Core Analytics
+1910,Tableau,BI Tools
+1911,Dashboarding,BI Tools
+1911,Excel,Core Analytics
+1911,SQL,Core Analytics
+1912,Qlik,BI Tools
+1913,DAX,BI Tools
+1913,Dashboarding,BI Tools
+1913,Data Visualization,BI Tools
+1913,Power BI,BI Tools
+1913,Python,Programming
+1913,SQL,Core Analytics
+1914,Statistics,Statistics
+1915,Advanced Excel,Core Analytics
+1915,Excel,Core Analytics
+1916,Data Warehousing,Data Engineering
+1916,Machine Learning,AI Analytics
+1916,Power BI,BI Tools
+1916,Python,Programming
+1917,SQL,Core Analytics
+1919,Data Quality,Core Analytics
+1919,Statistics,Statistics
+1920,Dashboarding,BI Tools
+1920,Power BI,BI Tools
+1920,SQL,Core Analytics
+1921,Business Storytelling,Business Skills
+1921,ETL,Data Engineering
+1921,Generative AI,AI Analytics
+1921,Power BI,BI Tools
+1921,Python,Programming
+1921,SQL,Core Analytics
+1921,Tableau,BI Tools
+1922,SQL,Core Analytics
+1922,Statistics,Statistics
+1923,Data Visualization,BI Tools
+1923,Power BI,BI Tools
+1924,Forecasting,Statistics
+1924,Machine Learning,AI Analytics
+1924,Python,Programming
+1924,R,Programming
+1924,SQL,Core Analytics
+1925,Machine Learning,AI Analytics
+1925,SQL,Core Analytics
+1925,Statistics,Statistics
+1926,Machine Learning,AI Analytics
+1927,A/B Testing,Statistics
+1927,Dashboarding,BI Tools
+1927,Power BI,BI Tools
+1927,Python,Programming
+1927,SQL,Core Analytics
+1928,Statistics,Statistics
+1929,Data Modeling,Data Engineering
+1929,SSIS,Data Engineering
+1929,Statistics,Statistics
+1930,Azure,Cloud
+1930,NLP,AI Analytics
+1930,Python,Programming
+1931,Data Governance,Data Engineering
+1931,Excel,Core Analytics
+1931,SQL,Core Analytics
+1931,Stakeholder Communication,Business Skills
+1932,Python,Programming
+1932,Statistics,Statistics
+1933,Data Quality,Core Analytics
+1933,Data Visualization,BI Tools
+1933,Power BI,BI Tools
+1934,Data Quality,Core Analytics
+1934,Data Visualization,BI Tools
+1934,GCP,Cloud
+1934,Machine Learning,AI Analytics
+1936,Dashboarding,BI Tools
+1936,Forecasting,Statistics
+1936,KPI Reporting,Business Skills
+1936,Power BI,BI Tools
+1936,Tableau,BI Tools
+1937,Data Visualization,BI Tools
+1937,Power BI,BI Tools
+1938,Power BI,BI Tools
+1938,Python,Programming
+1938,Statistics,Statistics
+1939,Communication Skills,Business Skills
+1939,Data Visualization,BI Tools
+1939,Machine Learning,AI Analytics
+1939,Power BI,BI Tools
+1939,Statistics,Statistics
+1940,Python,Programming
+1941,Predictive Modeling,Statistics
+1941,SQL,Core Analytics
+1942,Data Visualization,BI Tools
+1942,Power BI,BI Tools
+1942,SQL,Core Analytics
+1943,AWS,Cloud
+1943,Predictive Modeling,Statistics
+1943,Python,Programming
+1943,Statistics,Statistics
+1944,Dashboarding,BI Tools
+1945,Data Quality,Core Analytics
+1945,SQL,Core Analytics
+1945,Statistics,Statistics
+1945,Tableau,BI Tools
+1946,Azure,Cloud
+1946,Databricks,Data Engineering
+1946,Machine Learning,AI Analytics
+1947,Power BI,BI Tools
+1947,Python,Programming
+1947,SQL,Core Analytics
+1947,Tableau,BI Tools
+1948,Power BI,BI Tools
+1948,Python,Programming
+1948,SQL,Core Analytics
+1948,Tableau,BI Tools
+1949,Data Visualization,BI Tools
+1951,ETL,Data Engineering
+1952,Power BI,BI Tools
+1952,Python,Programming
+1954,Databricks,Data Engineering
+1954,Python,Programming
+1955,Hadoop,Data Engineering
+1955,Power BI,BI Tools
+1955,Python,Programming
+1955,SQL,Core Analytics
+1955,Spark,Data Engineering
+1956,Azure,Cloud
+1956,Data Warehousing,Data Engineering
+1956,NumPy,Programming
+1956,Power BI,BI Tools
+1956,SQL,Core Analytics
+1957,Data Quality,Core Analytics
+1957,Data Visualization,BI Tools
+1957,ETL,Data Engineering
+1957,GCP,Cloud
+1957,Power BI,BI Tools
+1957,Tableau,BI Tools
+1958,Data Governance,Data Engineering
+1958,Data Quality,Core Analytics
+1958,Data Visualization,BI Tools
+1958,SQL,Core Analytics
+1961,Power BI,BI Tools
+1961,Stakeholder Communication,Business Skills
+1962,Data Cleaning,Core Analytics
+1962,Power BI,BI Tools
+1962,Tableau,BI Tools
+1963,Machine Learning,AI Analytics
+1964,Data Quality,Core Analytics
+1965,Data Visualization,BI Tools
+1965,Power BI,BI Tools
+1965,SQL,Core Analytics
+1967,Excel,Core Analytics
+1970,SQL,Core Analytics
+1972,Data Visualization,BI Tools
+1972,Google Analytics,BI Tools
+1974,Hadoop,Data Engineering
+1974,Python,Programming
+1975,Machine Learning,AI Analytics
+1975,Python,Programming
+1975,SQL,Core Analytics
+1976,Data Visualization,BI Tools
+1976,Machine Learning,AI Analytics
+1976,Statistics,Statistics
+1977,SQL,Core Analytics
+1978,Data Modeling,Data Engineering
+1978,Data Quality,Core Analytics
+1978,Git,Programming
+1978,Machine Learning,AI Analytics
+1979,Jira,Business Skills
+1980,Data Quality,Core Analytics
+1980,Python,Programming
+1981,Advanced Excel,Core Analytics
+1981,Dashboarding,BI Tools
+1981,Excel,Core Analytics
+1981,Power BI,BI Tools
+1981,Tableau,BI Tools
+1982,Dashboarding,BI Tools
+1982,Data Visualization,BI Tools
+1982,Excel,Core Analytics
+1982,Looker,BI Tools
+1982,Power BI,BI Tools
+1982,Qlik,BI Tools
+1982,SQL,Core Analytics
+1982,Tableau,BI Tools
+1983,Excel,Core Analytics
+1983,Machine Learning,AI Analytics
+1983,Power BI,BI Tools
+1983,Python,Programming
+1983,R,Programming
+1983,SQL,Core Analytics
+1984,Data Modeling,Data Engineering
+1984,SQL,Core Analytics
+1984,Statistics,Statistics
+1985,Dashboarding,BI Tools
+1985,Excel,Core Analytics
+1985,Google Sheets,Core Analytics
+1985,Looker Studio,BI Tools
+1985,Power BI,BI Tools
+1985,Python,Programming
+1985,SQL,Core Analytics
+1986,Agile,Business Skills
+1986,Data Governance,Data Engineering
+1986,SQL,Core Analytics
+1987,Databricks,Data Engineering
+1987,Requirements Gathering,Business Skills
+1988,Data Quality,Core Analytics
+1988,Databricks,Data Engineering
+1988,Stakeholder Communication,Business Skills
+1989,Power BI,BI Tools
+1990,Data Quality,Core Analytics
+1991,Data Visualization,BI Tools
+1991,Power BI,BI Tools
+1992,Data Warehousing,Data Engineering
+1992,Power BI,BI Tools
+1992,SQL,Core Analytics
+1992,Stakeholder Communication,Business Skills
+1994,AWS,Cloud
+1994,NLP,AI Analytics
+1994,Python,Programming
+1994,Scikit-learn,Programming
+1998,Google Analytics,BI Tools
+1998,Power BI,BI Tools
+1999,Dashboarding,BI Tools
+1999,Google Analytics,BI Tools
+1999,Power BI,BI Tools
+2000,Google Analytics,BI Tools
+2003,Agile,Business Skills
+2003,Stakeholder Communication,Business Skills
+2004,Azure,Cloud
+2004,Jira,Business Skills
+2010,Requirements Gathering,Business Skills
+2012,Data Quality,Core Analytics
+2012,SQL,Core Analytics
+2012,Stakeholder Communication,Business Skills
+2012,Tableau,BI Tools
+2017,Power BI,BI Tools
+2018,Statistics,Statistics
+2020,Agile,Business Skills
+2020,Data Modeling,Data Engineering
+2020,ETL,Data Engineering
+2021,SQL,Core Analytics
+2022,Azure,Cloud
+2022,Power BI,BI Tools
+2022,Python,Programming
+2022,SQL,Core Analytics
+2022,Statistics,Statistics
+2023,SQL,Core Analytics
+2024,Agile,Business Skills
+2024,Excel,Core Analytics
+2025,Data Modeling,Data Engineering
+2025,Data Warehousing,Data Engineering
+2025,ETL,Data Engineering
+2025,SQL,Core Analytics
+2027,Excel,Core Analytics
+2027,Statistics,Statistics
+2029,Business Storytelling,Business Skills
+2029,Excel,Core Analytics
+2031,Data Visualization,BI Tools
+2031,Excel,Core Analytics
+2034,Advanced Excel,Core Analytics
+2034,Excel,Core Analytics
+2036,Agile,Business Skills
+2036,Jira,Business Skills
+2040,Forecasting,Statistics
+2041,Agile,Business Skills
+2041,Azure,Cloud
+2042,Requirements Gathering,Business Skills
+2043,Excel,Core Analytics
+2043,Python,Programming
+2043,Requirements Gathering,Business Skills
+2043,Statistics,Statistics
+2043,Tableau,BI Tools
+2044,Machine Learning,AI Analytics
+2044,Predictive Modeling,Statistics
+2044,Python,Programming
+2044,Requirements Gathering,Business Skills
+2044,SQL,Core Analytics
+2045,Machine Learning,AI Analytics
+2045,Power BI,BI Tools
+2045,Python,Programming
+2047,Forecasting,Statistics
+2049,Data Modeling,Data Engineering
+2049,Data Warehousing,Data Engineering
+2049,Power BI,BI Tools
+2049,Stakeholder Communication,Business Skills
+2050,Forecasting,Statistics
+2051,Python,Programming
+2053,Data Quality,Core Analytics
+2053,Power BI,BI Tools
+2054,Advanced Excel,Core Analytics
+2054,Excel,Core Analytics
+2055,Forecasting,Statistics
+2058,Forecasting,Statistics
+2062,Communication Skills,Business Skills
+2063,Communication Skills,Business Skills
+2064,Git,Programming
+2064,Machine Learning,AI Analytics
+2064,Python,Programming
+2066,Agile,Business Skills
+2066,Jira,Business Skills
+2067,Power BI,BI Tools
+2067,SQL,Core Analytics
+2067,Stakeholder Communication,Business Skills
+2068,Requirements Gathering,Business Skills
+2071,Agile,Business Skills
+2076,Agile,Business Skills
+2076,Stakeholder Communication,Business Skills
+2077,Generative AI,AI Analytics
+2077,Requirements Gathering,Business Skills
+2078,Data Quality,Core Analytics
+2082,Agile,Business Skills
+2082,Data Visualization,BI Tools
+2082,ETL,Data Engineering
+2082,Excel,Core Analytics
+2082,SQL,Core Analytics
+2084,Communication Skills,Business Skills
+2087,Agile,Business Skills
+2087,Jira,Business Skills
+2092,Agile,Business Skills
+2094,Agile,Business Skills
+2095,Agile,Business Skills
+2096,Agile,Business Skills
+2096,Python,Programming
+2096,SQL,Core Analytics
+2097,Agile,Business Skills
+2098,Requirements Gathering,Business Skills
+2099,Power BI,BI Tools
+2100,Excel,Core Analytics
+2100,Power BI,BI Tools
+2101,Agile,Business Skills
+2102,Dashboarding,BI Tools
+2102,Excel,Core Analytics
+2103,Excel,Core Analytics
+2103,KPI Reporting,Business Skills
+2103,Power BI,BI Tools
+2104,Excel,Core Analytics
+2104,Stakeholder Communication,Business Skills
+2106,Advanced Excel,Core Analytics
+2106,Communication Skills,Business Skills
+2106,Power BI,BI Tools
+2106,SQL,Core Analytics
+2109,BigQuery,Data Engineering
+2109,Excel,Core Analytics
+2109,GCP,Cloud
+2109,Looker,BI Tools
+2112,ETL,Data Engineering
+2112,SQL,Core Analytics
+2113,ETL,Data Engineering
+2115,Forecasting,Statistics
+2116,Agile,Business Skills
+2117,Power BI,BI Tools
+2117,Python,Programming
+2117,SQL,Core Analytics
+2119,Requirements Gathering,Business Skills
+2120,Agile,Business Skills
+2120,Requirements Gathering,Business Skills
+2121,AWS,Cloud
+2121,BigQuery,Data Engineering
+2121,GCP,Cloud
+2121,Python,Programming
+2121,Redshift,Data Engineering
+2121,Regression,Statistics
+2121,SQL,Core Analytics
+2121,Tableau,BI Tools
+2122,Agile,Business Skills
+2122,Dashboarding,BI Tools
+2122,Jira,Business Skills
+2122,SQL,Core Analytics
+2123,Advanced Excel,Core Analytics
+2123,Excel,Core Analytics
+2124,Advanced Excel,Core Analytics
+2124,Dashboarding,BI Tools
+2124,Excel,Core Analytics
+2124,Power BI,BI Tools
+2125,AWS,Cloud
+2125,Data Warehousing,Data Engineering
+2125,ETL,Data Engineering
+2125,Power BI,BI Tools
+2125,SQL,Core Analytics
+2125,Tableau,BI Tools
+2126,Power BI,BI Tools
+2126,Python,Programming
+2126,SQL,Core Analytics
+2127,Power BI,BI Tools
+2127,Snowflake,Data Engineering
+2128,KPI Reporting,Business Skills
+2128,Stakeholder Communication,Business Skills
+2130,Agile,Business Skills
+2130,Azure,Cloud
+2130,Jira,Business Skills
+2132,Machine Learning,AI Analytics
+2132,Predictive Modeling,Statistics
+2132,Python,Programming
+2132,SQL,Core Analytics
+2133,Agile,Business Skills
+2133,Data Quality,Core Analytics
+2134,Azure,Cloud
+2136,Azure,Cloud
+2137,Agile,Business Skills
+2137,Git,Programming
+2137,Jira,Business Skills
+2141,Azure,Cloud
+2141,Requirements Gathering,Business Skills
+2142,Requirements Gathering,Business Skills
+2144,Excel,Core Analytics
+2145,Forecasting,Statistics
+2152,Stakeholder Communication,Business Skills
+2155,SQL,Core Analytics
+2157,Requirements Gathering,Business Skills
+2158,Forecasting,Statistics
+2158,Power BI,BI Tools
+2163,Agile,Business Skills
+2163,Requirements Gathering,Business Skills
+2164,Requirements Gathering,Business Skills
+2164,SQL,Core Analytics
+2165,Advanced Excel,Core Analytics
+2165,Dashboarding,BI Tools
+2165,Excel,Core Analytics
+2165,Power BI,BI Tools
+2166,SQL,Core Analytics
+2167,Stakeholder Communication,Business Skills
+2169,Agile,Business Skills
+2169,Requirements Gathering,Business Skills
+2170,Agile,Business Skills
+2173,ETL,Data Engineering
+2173,SQL,Core Analytics
+2173,Snowflake,Data Engineering
+2174,Agile,Business Skills
+2177,Data Quality,Core Analytics
+2178,Statistics,Statistics
+2179,SQL,Core Analytics
+2180,Power BI,BI Tools
+2180,SQL,Core Analytics
+2182,Excel,Core Analytics
+2182,Python,Programming
+2182,R,Programming
+2182,SQL,Core Analytics
+2185,Requirements Gathering,Business Skills
+2189,Requirements Gathering,Business Skills
+2191,Agile,Business Skills
+2191,Communication Skills,Business Skills
+2192,Agile,Business Skills
+2193,Agile,Business Skills
+2193,Jira,Business Skills
+2193,Stakeholder Communication,Business Skills
+2195,Excel,Core Analytics
+2195,SQL,Core Analytics
+2196,Communication Skills,Business Skills
+2197,Communication Skills,Business Skills
+2198,Requirements Gathering,Business Skills
+2199,Agile,Business Skills
+2200,Power BI,BI Tools
+2200,Requirements Gathering,Business Skills
+2202,SQL,Core Analytics
+2205,Excel,Core Analytics
+2206,Data Cleaning,Core Analytics
+2206,Data Quality,Core Analytics
+2208,Excel,Core Analytics
+2209,Data Quality,Core Analytics
+2209,Data Warehousing,Data Engineering
+2209,SQL,Core Analytics
+2210,Data Quality,Core Analytics
+2211,Excel,Core Analytics
+2211,Power BI,BI Tools
+2211,Python,Programming
+2211,SQL,Core Analytics
+2212,Advanced Excel,Core Analytics
+2212,Power BI,BI Tools
+2213,Data Visualization,BI Tools
+2213,Power BI,BI Tools
+2213,Tableau,BI Tools
+2214,Business Storytelling,Business Skills
+2215,Agile,Business Skills
+2218,AWS,Cloud
+2218,Data Governance,Data Engineering
+2218,Python,Programming
+2218,Redshift,Data Engineering
+2219,Dashboarding,BI Tools
+2219,Generative AI,AI Analytics
+2220,Data Governance,Data Engineering
+2220,Data Modeling,Data Engineering
+2220,Data Quality,Core Analytics
+2220,Python,Programming
+2220,Snowflake,Data Engineering
+2221,Requirements Gathering,Business Skills
+2222,Business Storytelling,Business Skills
+2223,Generative AI,AI Analytics
+2223,Python,Programming
+2223,SQL,Core Analytics
+2224,Agile,Business Skills
+2224,Jira,Business Skills
+2225,Agile,Business Skills
+2225,Communication Skills,Business Skills
+2225,Jira,Business Skills
+2225,SQL,Core Analytics
+2226,Forecasting,Statistics
+2227,SQL,Core Analytics
+2228,Google Analytics,BI Tools
+2228,Machine Learning,AI Analytics
+2228,Python,Programming
+2228,R,Programming
+2230,Dashboarding,BI Tools
+2230,Data Warehousing,Data Engineering
+2230,KPI Reporting,Business Skills
+2230,Python,Programming
+2230,SQL,Core Analytics
+2231,SQL,Core Analytics
+2232,Agile,Business Skills
+2232,Jira,Business Skills
+2233,Requirements Gathering,Business Skills
+2233,SQL,Core Analytics
+2233,Stakeholder Communication,Business Skills
+2234,Requirements Gathering,Business Skills
+2235,Dashboarding,BI Tools
+2235,Excel,Core Analytics
+2235,Python,Programming
+2235,SQL,Core Analytics
+2236,LLMs,AI Analytics
+2237,Agile,Business Skills
+2238,Agile,Business Skills
+2241,Agile,Business Skills
+2242,SQL,Core Analytics
+2243,Agile,Business Skills
+2244,Python,Programming
+2244,SQL,Core Analytics
+2245,Data Quality,Core Analytics
+2246,Agile,Business Skills
+2247,Stakeholder Communication,Business Skills
+2248,Agile,Business Skills
+2248,Jira,Business Skills
+2251,Forecasting,Statistics
+2252,Data Quality,Core Analytics
+2252,Stakeholder Communication,Business Skills
+2253,Agile,Business Skills
+2253,Stakeholder Communication,Business Skills
+2256,Git,Programming
+2256,Machine Learning,AI Analytics
+2256,Python,Programming
+2256,SQL,Core Analytics
+2257,ETL,Data Engineering
+2257,Python,Programming
+2257,SQL,Core Analytics
+2258,Data Cleaning,Core Analytics
+2258,Data Governance,Data Engineering
+2259,Python,Programming
+2259,SQL,Core Analytics
+2260,Data Quality,Core Analytics
+2261,Excel,Core Analytics
+2261,Python,Programming
+2261,SQL,Core Analytics
+2263,Advanced Excel,Core Analytics
+2263,Excel,Core Analytics
+2263,Power BI,BI Tools
+2263,Power Query,BI Tools
+2263,SQL,Core Analytics
+2264,Data Modeling,Data Engineering
+2264,Python,Programming
+2264,SQL,Core Analytics
+2265,Azure,Cloud
+2265,Data Warehousing,Data Engineering
+2265,ETL,Data Engineering
+2265,Power BI,BI Tools
+2265,Python,Programming
+2266,Azure,Cloud
+2266,Business Storytelling,Business Skills
+2266,Databricks,Data Engineering
+2266,Python,Programming
+2266,Statistics,Statistics
+2267,Machine Learning,AI Analytics
+2267,SQL,Core Analytics
+2268,Power BI,BI Tools
+2268,SQL,Core Analytics
+2269,ETL,Data Engineering
+2269,SQL,Core Analytics
+2270,Data Quality,Core Analytics
+2270,SQL,Core Analytics
+2271,Forecasting,Statistics
+2271,Python,Programming
+2271,Statistics,Statistics
+2273,Data Quality,Core Analytics
+2273,SQL,Core Analytics
+2275,Data Quality,Core Analytics
+2276,Data Quality,Core Analytics
+2277,Agile,Business Skills
+2278,Agile,Business Skills
+2279,Excel,Core Analytics
+2279,Statistics,Statistics
+2280,Data Quality,Core Analytics
+2281,SQL,Core Analytics
+2281,Tableau,BI Tools
+2284,Data Quality,Core Analytics
+2287,Data Modeling,Data Engineering
+2287,Power BI,BI Tools
+2288,Power BI,BI Tools
+2293,Requirements Gathering,Business Skills
+2297,Requirements Gathering,Business Skills
+2298,Agile,Business Skills
+2299,Data Quality,Core Analytics
+2299,Statistics,Statistics
+2300,Excel,Core Analytics
+2300,Power BI,BI Tools
+2301,Excel,Core Analytics
+2301,Power BI,BI Tools
+2301,Tableau,BI Tools
+2302,Advanced Excel,Core Analytics
+2302,Data Quality,Core Analytics
+2302,Power BI,BI Tools
+2304,Advanced Excel,Core Analytics
+2304,Dashboarding,BI Tools
+2304,Excel,Core Analytics
+2304,Power BI,BI Tools
+2307,Dashboarding,BI Tools
+2308,Dashboarding,BI Tools
+2308,Data Quality,Core Analytics
+2311,Data Quality,Core Analytics
+2311,Forecasting,Statistics
+2312,Advanced Excel,Core Analytics
+2312,Excel,Core Analytics
+2312,Power Query,BI Tools
+2312,SQL,Core Analytics
+2313,Advanced Excel,Core Analytics
+2313,Excel,Core Analytics
+2314,Advanced Excel,Core Analytics
+2315,Advanced Excel,Core Analytics
+2315,Communication Skills,Business Skills
+2315,Excel,Core Analytics
+2315,Power BI,BI Tools
+2316,Excel,Core Analytics
+2318,Advanced Excel,Core Analytics
+2318,Excel,Core Analytics
+2319,Advanced Excel,Core Analytics
+2319,Excel,Core Analytics
+2319,Python,Programming
+2319,SQL,Core Analytics
+2320,Advanced Excel,Core Analytics
+2320,Excel,Core Analytics
+2321,Advanced Excel,Core Analytics
+2321,Data Quality,Core Analytics
+2321,Excel,Core Analytics
+2322,Excel,Core Analytics
+2322,Power BI,BI Tools
+2323,Excel,Core Analytics
+2323,Power BI,BI Tools
+2324,Airflow,Data Engineering
+2324,Machine Learning,AI Analytics
+2325,Agile,Business Skills
+2326,Agile,Business Skills
+2332,Azure,Cloud
+2332,DAX,BI Tools
+2332,Dashboarding,BI Tools
+2332,Data Visualization,BI Tools
+2332,Power BI,BI Tools
+2333,Data Modeling,Data Engineering
+2337,ETL,Data Engineering
+2337,Power BI,BI Tools
+2337,Python,Programming
+2337,Tableau,BI Tools
+2338,Business Storytelling,Business Skills
+2341,Business Storytelling,Business Skills
+2342,Forecasting,Statistics
+2343,Forecasting,Statistics
+2345,Power BI,BI Tools
+2345,Statistics,Statistics
+2347,Statistics,Statistics
+2349,Data Modeling,Data Engineering
+2350,Advanced Excel,Core Analytics
+2350,Excel,Core Analytics
+2350,Power BI,BI Tools
+2351,Requirements Gathering,Business Skills
+2352,Statistics,Statistics
+2353,Data Quality,Core Analytics
+2353,Excel,Core Analytics
+2354,Data Quality,Core Analytics
+2358,Agile,Business Skills
+2358,SQL,Core Analytics
+2361,Requirements Gathering,Business Skills
+2362,Forecasting,Statistics
+2362,SQL,Core Analytics
+2363,Excel,Core Analytics
+2363,Power BI,BI Tools
+2363,Python,Programming
+2363,SQL,Core Analytics
+2363,Tableau,BI Tools
+2364,Advanced Excel,Core Analytics
+2364,Excel,Core Analytics
+2364,Google Sheets,Core Analytics
+2364,Looker Studio,BI Tools
+2364,Power BI,BI Tools
+2364,SQL,Core Analytics
+2365,Dashboarding,BI Tools
+2365,Excel,Core Analytics
+2366,Advanced Excel,Core Analytics
+2366,Excel,Core Analytics
+2366,Power BI,BI Tools
+2367,Excel,Core Analytics
+2368,Excel,Core Analytics
+2369,Advanced Excel,Core Analytics
+2369,Excel,Core Analytics
+2371,SQL,Core Analytics
+2372,Regression,Statistics
+2373,Agile,Business Skills
+2374,Requirements Gathering,Business Skills
+2378,Requirements Gathering,Business Skills
+2380,Data Cleaning,Core Analytics
+2380,SQL,Core Analytics
+2381,Agile,Business Skills
+2382,Agile,Business Skills
+2384,Excel,Core Analytics
+2384,SQL,Core Analytics
+2384,Stakeholder Communication,Business Skills
+2385,Machine Learning,AI Analytics
+2390,Forecasting,Statistics
+2390,Power BI,BI Tools
+2391,Python,Programming
+2391,SQL,Core Analytics
+2393,Hadoop,Data Engineering
+2393,Spark,Data Engineering
+2394,Agile,Business Skills
+2394,Jira,Business Skills
+2395,Agile,Business Skills
+2396,Agile,Business Skills
+2397,Data Modeling,Data Engineering
+2397,Data Visualization,BI Tools
+2397,Excel,Core Analytics
+2397,Power BI,BI Tools
+2397,SQL,Core Analytics
+2401,Communication Skills,Business Skills
+2402,Dashboarding,BI Tools
+2402,Excel,Core Analytics
+2402,Power BI,BI Tools
+2402,Tableau,BI Tools
+2406,Dashboarding,BI Tools
+2406,Data Modeling,Data Engineering
+2406,Data Quality,Core Analytics
+2410,Data Modeling,Data Engineering
+2411,Agile,Business Skills
+2411,Jira,Business Skills
+2413,Agile,Business Skills
+2414,Agile,Business Skills
+2414,Jira,Business Skills
+2420,Advanced Excel,Core Analytics
+2420,Excel,Core Analytics
+2420,Power BI,BI Tools
+2421,Excel,Core Analytics
+2422,Agile,Business Skills
+2423,Data Governance,Data Engineering
+2424,Agile,Business Skills
+2424,Excel,Core Analytics
+2426,Excel,Core Analytics
+2426,Power BI,BI Tools
+2426,SQL,Core Analytics
+2427,Requirements Gathering,Business Skills
+2435,Power BI,BI Tools
+2436,Data Quality,Core Analytics
+2439,Data Warehousing,Data Engineering
+2439,Power BI,BI Tools
+2440,Data Modeling,Data Engineering
+2440,Excel,Core Analytics
+2440,Power BI,BI Tools
+2440,SQL,Core Analytics
+2441,DAX,BI Tools
+2441,Dashboarding,BI Tools
+2441,Data Warehousing,Data Engineering
+2441,Power BI,BI Tools
+2441,SQL,Core Analytics
+2441,Snowflake,Data Engineering
+2442,Agile,Business Skills
+2442,Data Visualization,BI Tools
+2442,Power BI,BI Tools
+2442,SSIS,Data Engineering
+2443,DAX,BI Tools
+2443,Data Visualization,BI Tools
+2443,Power BI,BI Tools
+2443,SQL,Core Analytics
+2444,DAX,BI Tools
+2444,Dashboarding,BI Tools
+2444,Data Visualization,BI Tools
+2444,Power BI,BI Tools
+2444,Python,Programming
+2444,SQL,Core Analytics
+2444,Tableau,BI Tools
+2448,Data Quality,Core Analytics
+2449,Agile,Business Skills
+2452,Requirements Gathering,Business Skills
+2453,Data Quality,Core Analytics
+2453,Python,Programming
+2454,Data Quality,Core Analytics
+2456,Requirements Gathering,Business Skills
+2457,Agile,Business Skills
+2459,Data Visualization,BI Tools
+2459,SQL,Core Analytics
+2460,Stakeholder Communication,Business Skills
+2466,Dashboarding,BI Tools
+2466,Excel,Core Analytics
+2466,Power BI,BI Tools
+2467,Excel,Core Analytics
+2468,Google Analytics,BI Tools
+2468,Python,Programming
+2468,SQL,Core Analytics
+2470,Business Storytelling,Business Skills
+2470,Python,Programming
+2471,Agile,Business Skills
+2472,Agile,Business Skills
+2472,Jira,Business Skills
+2472,Requirements Gathering,Business Skills
+2473,Google Analytics,BI Tools
+2473,Statistics,Statistics
+2474,Dashboarding,BI Tools
+2474,Python,Programming
+2475,Data Quality,Core Analytics
+2475,Excel,Core Analytics
+2477,Agile,Business Skills
+2480,Agile,Business Skills
+2482,Agile,Business Skills
+2484,Forecasting,Statistics
+2485,Dashboarding,BI Tools
+2485,Data Warehousing,Data Engineering
+2485,Power BI,BI Tools
+2485,Python,Programming
+2487,Google Analytics,BI Tools
+2488,Agile,Business Skills
+2488,Jira,Business Skills
+2489,Data Modeling,Data Engineering
+2489,SQL,Core Analytics
+2490,Jira,Business Skills
+2491,Python,Programming
+2491,SQL,Core Analytics
+2492,SQL,Core Analytics
+2493,Power BI,BI Tools
+2493,Python,Programming
+2494,Communication Skills,Business Skills
+2494,Requirements Gathering,Business Skills
+2496,Statistics,Statistics
+2498,Jira,Business Skills
+2500,SQL,Core Analytics
+2502,Python,Programming
+2504,Excel,Core Analytics
+2505,Forecasting,Statistics
+2505,Power BI,BI Tools
+2507,Agile,Business Skills
+2509,Communication Skills,Business Skills
+2509,Stakeholder Communication,Business Skills
+2511,Agile,Business Skills
+2514,Python,Programming
+2514,SQL,Core Analytics
+2514,pandas,Programming
+2515,Python,Programming
+2517,Machine Learning,AI Analytics
+2517,Statistics,Statistics
+2518,Machine Learning,AI Analytics
+2518,Statistics,Statistics
+2519,Data Quality,Core Analytics
+2520,Dashboarding,BI Tools
+2520,SQL,Core Analytics
+2525,Agile,Business Skills
+2525,Jira,Business Skills
+2526,Agile,Business Skills
+2527,Requirements Gathering,Business Skills
+2527,Stakeholder Communication,Business Skills
+2529,Requirements Gathering,Business Skills
+2529,Stakeholder Communication,Business Skills
+2533,Dashboarding,BI Tools
+2533,Data Visualization,BI Tools
+2533,Excel,Core Analytics
+2533,Power BI,BI Tools
+2534,DAX,BI Tools
+2534,Dashboarding,BI Tools
+2534,Excel,Core Analytics
+2534,Power BI,BI Tools
+2534,Power Query,BI Tools
+2534,SQL,Core Analytics
+2535,Advanced Excel,Core Analytics
+2535,Dashboarding,BI Tools
+2535,Excel,Core Analytics
+2535,SQL,Core Analytics
+2536,Business Storytelling,Business Skills
+2536,Communication Skills,Business Skills
+2536,Excel,Core Analytics
+2537,Excel,Core Analytics
+2537,Power BI,BI Tools
+2537,SQL,Core Analytics
+2537,Tableau,BI Tools
+2541,Excel,Core Analytics
+2541,Stakeholder Communication,Business Skills
+2544,Advanced Excel,Core Analytics
+2544,Communication Skills,Business Skills
+2546,Data Visualization,BI Tools
+2546,Excel,Core Analytics
+2546,Power BI,BI Tools
+2546,Statistics,Statistics
+2548,Business Storytelling,Business Skills
+2548,Communication Skills,Business Skills
+2550,Business Storytelling,Business Skills
+2550,Communication Skills,Business Skills
+2550,Data Visualization,BI Tools
+2554,Stakeholder Communication,Business Skills
+2555,Forecasting,Statistics
+2556,Power BI,BI Tools
+2556,Python,Programming
+2556,SQL,Core Analytics
+2556,Statistics,Statistics
+2558,Python,Programming
+2560,Advanced Excel,Core Analytics
+2564,GCP,Cloud
+2565,Data Quality,Core Analytics
+2568,Excel,Core Analytics
+2568,Forecasting,Statistics
+2577,SQL,Core Analytics
+2578,SQL,Core Analytics
+2586,Statistics,Statistics
+2587,Agile,Business Skills
+2587,Jira,Business Skills
+2588,Agile,Business Skills
+2588,Jira,Business Skills
+2588,Stakeholder Communication,Business Skills
+2589,Agile,Business Skills
+2589,Jira,Business Skills
+2590,Dashboarding,BI Tools
+2590,Tableau,BI Tools
+2596,Customer Segmentation,Marketing Analytics
+2596,Data Visualization,BI Tools
+2596,Predictive Modeling,Statistics
+2596,Python,Programming
+2596,SQL,Core Analytics
+2596,Statistics,Statistics
+2597,Data Governance,Data Engineering
+2598,Power BI,BI Tools
+2599,Data Visualization,BI Tools
+2599,Power BI,BI Tools
+2599,Predictive Modeling,Statistics
+2600,Advanced Excel,Core Analytics
+2600,Data Quality,Core Analytics
+2601,Forecasting,Statistics
+2602,Excel,Core Analytics
+2602,Tableau,BI Tools
+2605,Dashboarding,BI Tools
+2605,Google Sheets,Core Analytics
+2605,KPI Reporting,Business Skills
+2606,Data Visualization,BI Tools
+2606,SQL,Core Analytics
+2607,Dashboarding,BI Tools
+2611,Business Storytelling,Business Skills
+2611,SQL,Core Analytics
+2612,Jira,Business Skills
+2612,Power BI,BI Tools
+2613,Stakeholder Communication,Business Skills
+2616,Requirements Gathering,Business Skills
+2617,Agile,Business Skills
+2617,Requirements Gathering,Business Skills
+2618,Agile,Business Skills
+2618,Excel,Core Analytics
+2619,Agile,Business Skills
+2619,Data Modeling,Data Engineering
+2619,Jira,Business Skills
+2620,Agile,Business Skills
+2620,Requirements Gathering,Business Skills
+2622,Agile,Business Skills
+2622,Jira,Business Skills
+2622,Requirements Gathering,Business Skills
+2626,Requirements Gathering,Business Skills
+2627,Stakeholder Communication,Business Skills
+2628,Requirements Gathering,Business Skills
+2630,Requirements Gathering,Business Skills
+2631,Tableau,BI Tools
+2634,Agile,Business Skills
+2635,Agile,Business Skills
+2635,Azure,Cloud
+2636,Agile,Business Skills
+2637,Agile,Business Skills
+2637,Stakeholder Communication,Business Skills
+2638,Agile,Business Skills
+2639,Jira,Business Skills
+2639,Requirements Gathering,Business Skills
+2640,Agile,Business Skills
+2641,Agile,Business Skills
+2642,Agile,Business Skills
+2642,Data Modeling,Data Engineering
+2642,Stakeholder Communication,Business Skills
+2643,Requirements Gathering,Business Skills
+2646,Stakeholder Communication,Business Skills
+2650,Agile,Business Skills
+2657,Dashboarding,BI Tools
+2658,Agile,Business Skills
+2658,Jira,Business Skills
+2661,Data Governance,Data Engineering
+2661,ETL,Data Engineering
+2661,SQL,Core Analytics
+2662,Power BI,BI Tools
+2662,SQL,Core Analytics
+2663,Excel,Core Analytics
+2663,Power BI,BI Tools
+2663,SQL,Core Analytics
+2667,Python,Programming
+2667,SQL,Core Analytics
+2668,Communication Skills,Business Skills
+2668,Data Modeling,Data Engineering
+2670,Predictive Modeling,Statistics
+2671,Data Modeling,Data Engineering
+2671,Excel,Core Analytics
+2671,Redshift,Data Engineering
+2671,SQL,Core Analytics
+2672,Forecasting,Statistics
+2672,Machine Learning,AI Analytics
+2672,Statistics,Statistics
+2673,Data Quality,Core Analytics
+2673,Requirements Gathering,Business Skills
+2674,Dashboarding,BI Tools
+2676,Dashboarding,BI Tools
+2677,Google Analytics,BI Tools
+2678,Data Modeling,Data Engineering
+2678,Machine Learning,AI Analytics
+2679,Excel,Core Analytics
+2679,SQL,Core Analytics
+2680,Power BI,BI Tools
+2681,Excel,Core Analytics
+2681,Python,Programming
+2681,SQL,Core Analytics
+2682,Data Quality,Core Analytics
+2684,Jira,Business Skills
+2684,Requirements Gathering,Business Skills
+2684,SQL,Core Analytics
+2685,Requirements Gathering,Business Skills
+2688,Requirements Gathering,Business Skills
+2688,SQL,Core Analytics
+2689,Stakeholder Communication,Business Skills
+2692,Requirements Gathering,Business Skills
+2693,Agile,Business Skills
+2694,Google Analytics,BI Tools
+2695,Azure,Cloud
+2695,Stakeholder Communication,Business Skills
+2697,Agile,Business Skills
+2697,Jira,Business Skills
+2697,Power BI,BI Tools
+2697,SQL,Core Analytics
+2697,Tableau,BI Tools
+2698,SQL,Core Analytics
+2700,Data Quality,Core Analytics
+2701,Jira,Business Skills
+2702,Power BI,BI Tools
+2702,Python,Programming
+2703,Agile,Business Skills
+2703,Generative AI,AI Analytics
+2703,SQL,Core Analytics
+2703,Stakeholder Communication,Business Skills
+2704,Requirements Gathering,Business Skills
+2704,Stakeholder Communication,Business Skills
+2705,SQL,Core Analytics
+2706,Communication Skills,Business Skills
+2706,Excel,Core Analytics
+2707,Communication Skills,Business Skills
+2707,Jira,Business Skills
+2708,Agile,Business Skills
+2709,Agile,Business Skills
+2710,Agile,Business Skills
+2711,Data Modeling,Data Engineering
+2711,Jira,Business Skills
+2711,Power BI,BI Tools
+2711,Python,Programming
+2711,SQL,Core Analytics
+2712,Agile,Business Skills
+2714,Communication Skills,Business Skills
+2715,Agile,Business Skills
+2715,Jira,Business Skills
+2716,SQL,Core Analytics
+2716,Stakeholder Communication,Business Skills
+2717,Agile,Business Skills
+2718,Agile,Business Skills
+2719,GCP,Cloud
+2720,Agile,Business Skills
+2721,Agile,Business Skills
+2721,Machine Learning,AI Analytics
+2722,Agile,Business Skills
+2723,Machine Learning,AI Analytics
+2723,NLP,AI Analytics
+2723,Power BI,BI Tools
+2723,Python,Programming
+2723,SQL,Core Analytics
+2723,Tableau,BI Tools
+2724,Requirements Gathering,Business Skills
+2725,Agile,Business Skills
+2726,Forecasting,Statistics
+2727,Stakeholder Communication,Business Skills
+2729,Power BI,BI Tools
+2729,Qlik,BI Tools
+2729,Statistics,Statistics
+2733,Agile,Business Skills
+2734,SQL,Core Analytics
+2736,Business Storytelling,Business Skills
+2736,Git,Programming
+2736,Python,Programming
+2736,Snowflake,Data Engineering
+2737,Data Modeling,Data Engineering
+2737,Jira,Business Skills
+2737,Power BI,BI Tools
+2737,Python,Programming
+2737,SQL,Core Analytics
+2738,Agile,Business Skills
+2740,Agile,Business Skills
+2743,Agile,Business Skills
+2745,Data Modeling,Data Engineering
+2745,Jira,Business Skills
+2745,Power BI,BI Tools
+2745,Python,Programming
+2745,SQL,Core Analytics
+2747,Jira,Business Skills
+2747,Requirements Gathering,Business Skills
+2749,Agile,Business Skills
+2749,Communication Skills,Business Skills
+2752,Agile,Business Skills
+2753,Agile,Business Skills
+2753,Jira,Business Skills
+2753,SQL,Core Analytics
+2754,Requirements Gathering,Business Skills
+2754,SQL,Core Analytics
+2757,Requirements Gathering,Business Skills
+2757,SQL,Core Analytics
+2759,Google Analytics,BI Tools
+2761,Machine Learning,AI Analytics
+2762,Communication Skills,Business Skills
+2763,Agile,Business Skills
+2763,Communication Skills,Business Skills
+2766,Agile,Business Skills
+2766,Jira,Business Skills
+2767,NLP,AI Analytics
+2767,Requirements Gathering,Business Skills
+2768,Agile,Business Skills
+2768,Jira,Business Skills
+2769,Agile,Business Skills
+2769,Jira,Business Skills
+2770,Requirements Gathering,Business Skills
+2770,Stakeholder Communication,Business Skills
+2771,Agile,Business Skills
+2771,Stakeholder Communication,Business Skills
+2772,Agile,Business Skills
+2773,Agile,Business Skills
+2773,Excel,Core Analytics
+2773,Jira,Business Skills
+2775,Stakeholder Communication,Business Skills
+2776,Excel,Core Analytics
+2777,Agile,Business Skills
+2781,Data Quality,Core Analytics
+2781,Power BI,BI Tools
+2782,Power BI,BI Tools
+2783,Power BI,BI Tools
+2784,Agile,Business Skills
+2785,Requirements Gathering,Business Skills
+2785,Stakeholder Communication,Business Skills
+2788,Requirements Gathering,Business Skills
+2788,SQL,Core Analytics
+2791,Data Quality,Core Analytics
+2792,A/B Testing,Statistics
+2792,Funnel Analysis,Product Analytics
+2792,Python,Programming
+2792,SQL,Core Analytics
+2793,Agile,Business Skills
+2793,Requirements Gathering,Business Skills
+2793,Stakeholder Communication,Business Skills
+2795,Agile,Business Skills
+2796,Requirements Gathering,Business Skills
+2797,Agile,Business Skills
+2797,Requirements Gathering,Business Skills
+2798,Power BI,BI Tools
+2800,Power BI,BI Tools
+2801,AWS,Cloud
+2801,Azure,Cloud
+2801,Data Modeling,Data Engineering
+2801,Data Quality,Core Analytics
+2801,GCP,Cloud
+2802,Requirements Gathering,Business Skills
+2803,Agile,Business Skills
+2805,Agile,Business Skills
+2805,Requirements Gathering,Business Skills
+2806,Agile,Business Skills
+2806,Requirements Gathering,Business Skills
+2809,Requirements Gathering,Business Skills
+2819,Requirements Gathering,Business Skills
+2820,Data Modeling,Data Engineering
+2820,Machine Learning,AI Analytics
+2820,Python,Programming
+2820,SQL,Core Analytics
+2821,Data Modeling,Data Engineering
+2821,SQL,Core Analytics
+2822,SQL,Core Analytics
+2824,Requirements Gathering,Business Skills
+2825,Requirements Gathering,Business Skills
+2826,Agile,Business Skills
+2826,Data Quality,Core Analytics
+2827,Agile,Business Skills
+2828,Agile,Business Skills
+2831,Agile,Business Skills
+2832,Agile,Business Skills
+2832,Jira,Business Skills
+2833,Agile,Business Skills
+2834,Python,Programming
+2836,Data Modeling,Data Engineering
+2839,Requirements Gathering,Business Skills
+2840,Jira,Business Skills
+2843,Requirements Gathering,Business Skills
+2843,Stakeholder Communication,Business Skills
+2844,Requirements Gathering,Business Skills
+2844,SQL,Core Analytics
+2845,Agile,Business Skills
+2845,Stakeholder Communication,Business Skills
+2847,Agile,Business Skills
+2847,Jira,Business Skills
+2847,Requirements Gathering,Business Skills
+2848,Jira,Business Skills
+2849,Agile,Business Skills
+2852,Power BI,BI Tools
+2852,Power Query,BI Tools
+2852,Python,Programming
+2852,SQL,Core Analytics
+2853,Forecasting,Statistics
+2853,Power BI,BI Tools
+2853,SQL,Core Analytics
+2854,Data Governance,Data Engineering
+2854,Data Quality,Core Analytics
+2856,Agile,Business Skills
+2856,Data Warehousing,Data Engineering
+2856,ETL,Data Engineering
+2856,SQL,Core Analytics
+2858,SQL,Core Analytics
+2860,Hadoop,Data Engineering
+2860,SQL,Core Analytics
+2860,Tableau,BI Tools
+2861,Power BI,BI Tools
+2861,Tableau,BI Tools
+2862,Python,Programming
+2862,SQL,Core Analytics
+2862,Snowflake,Data Engineering
+2862,Spark,Data Engineering
+2863,Data Cleaning,Core Analytics
+2863,Data Quality,Core Analytics
+2863,SQL,Core Analytics
+2864,Git,Programming
+2864,Power BI,BI Tools
+2864,Python,Programming
+2864,SQL,Core Analytics
+2864,Statistics,Statistics
+2865,Machine Learning,AI Analytics
+2866,Business Storytelling,Business Skills
+2866,Forecasting,Statistics
+2866,Power BI,BI Tools
+2866,Python,Programming
+2866,Snowflake,Data Engineering
+2867,Power BI,BI Tools
+2867,SQL,Core Analytics
+2868,Excel,Core Analytics
+2868,Python,Programming
+2868,SQL,Core Analytics
+2869,Data Warehousing,Data Engineering
+2869,Git,Programming
+2869,Python,Programming
+2869,Snowflake,Data Engineering
+2870,Python,Programming
+2870,SQL,Core Analytics
+2870,Spark,Data Engineering
+2871,Databricks,Data Engineering
+2871,ETL,Data Engineering
+2872,Statistics,Statistics
+2873,Python,Programming
+2873,Requirements Gathering,Business Skills
+2873,Statistics,Statistics
+2874,Machine Learning,AI Analytics
+2874,Python,Programming
+2874,SQL,Core Analytics
+2876,Excel,Core Analytics
+2876,Google Sheets,Core Analytics
+2876,Looker Studio,BI Tools
+2876,Power BI,BI Tools
+2876,SQL,Core Analytics
+2877,Data Modeling,Data Engineering
+2877,Predictive Modeling,Statistics
+2878,Azure,Cloud
+2878,Data Modeling,Data Engineering
+2878,Data Quality,Core Analytics
+2878,Prompt Engineering,AI Analytics
+2879,Agile,Business Skills
+2879,SQL,Core Analytics
+2880,Data Cleaning,Core Analytics
+2880,Data Quality,Core Analytics
+2880,ETL,Data Engineering
+2881,Data Visualization,BI Tools
+2881,Qlik,BI Tools
+2881,SQL,Core Analytics
+2882,Data Quality,Core Analytics
+2883,Python,Programming
+2883,R,Programming
+2884,Forecasting,Statistics
+2884,GCP,Cloud
+2884,Machine Learning,AI Analytics
+2884,SQL,Core Analytics
+2885,Data Quality,Core Analytics
+2885,Forecasting,Statistics
+2885,Stakeholder Communication,Business Skills
+2886,Databricks,Data Engineering
+2886,SQL,Core Analytics
+2886,Snowflake,Data Engineering
+2886,Tableau,BI Tools
+2887,Databricks,Data Engineering
+2887,KPI Reporting,Business Skills
+2887,Machine Learning,AI Analytics
+2887,Predictive Modeling,Statistics
+2887,SQL,Core Analytics
+2887,Statistics,Statistics
+2888,Forecasting,Statistics
+2889,SQL,Core Analytics
+2890,Business Storytelling,Business Skills
+2890,Dashboarding,BI Tools
+2890,SQL,Core Analytics
+2891,Statistics,Statistics
+2892,Forecasting,Statistics
+2893,Statistics,Statistics
+2894,Google Analytics,BI Tools
+2894,Power BI,BI Tools
+2894,SQL,Core Analytics
+2895,SQL,Core Analytics
+2896,Data Warehousing,Data Engineering
+2896,Power BI,BI Tools
+2896,Python,Programming
+2896,Snowflake,Data Engineering
+2897,Data Quality,Core Analytics
+2897,Excel,Core Analytics
+2897,SQL,Core Analytics
+2898,Azure,Cloud
+2898,Machine Learning,AI Analytics
+2898,Power BI,BI Tools
+2898,Python,Programming
+2899,Advanced Excel,Core Analytics
+2899,Dashboarding,BI Tools
+2900,Machine Learning,AI Analytics
+2900,Statistics,Statistics
+2901,ETL,Data Engineering
+2902,Regression,Statistics
+2903,BigQuery,Data Engineering
+2903,Forecasting,Statistics
+2903,GCP,Cloud
+2903,Power BI,BI Tools
+2903,Python,Programming
+2903,SQL,Core Analytics
+2904,Data Visualization,BI Tools
+2904,ETL,Data Engineering
+2905,Data Quality,Core Analytics
+2906,Agile,Business Skills
+2906,Power BI,BI Tools
+2907,Python,Programming
+2908,Power BI,BI Tools
+2908,Python,Programming
+2908,Tableau,BI Tools
+2909,Data Governance,Data Engineering
+2909,Data Quality,Core Analytics
+2910,SQL,Core Analytics
+2911,BigQuery,Data Engineering
+2911,Data Modeling,Data Engineering
+2911,GCP,Cloud
+2911,Looker Studio,BI Tools
+2911,SQL,Core Analytics
+2912,Dashboarding,BI Tools
+2912,Data Visualization,BI Tools
+2912,Excel,Core Analytics
+2912,Python,Programming
+2912,SQL,Core Analytics
+2913,Excel,Core Analytics
+2913,Statistics,Statistics
+2914,Machine Learning,AI Analytics
+2914,Predictive Modeling,Statistics
+2915,Data Visualization,BI Tools
+2915,Power BI,BI Tools
+2915,SQL,Core Analytics
+2915,Tableau,BI Tools
+2916,Azure,Cloud
+2916,Data Warehousing,Data Engineering
+2916,ETL,Data Engineering
+2916,Power BI,BI Tools
+2916,Python,Programming
+2916,SQL,Core Analytics
+2916,Tableau,BI Tools
+2917,Dashboarding,BI Tools
+2917,Data Visualization,BI Tools
+2917,Power BI,BI Tools
+2917,Qlik,BI Tools
+2917,SQL,Core Analytics
+2917,Tableau,BI Tools
+2918,Dashboarding,BI Tools
+2918,Forecasting,Statistics
+2918,Power BI,BI Tools
+2918,Predictive Modeling,Statistics
+2918,Python,Programming
+2918,Redshift,Data Engineering
+2918,Statistics,Statistics
+2919,Excel,Core Analytics
+2919,Power BI,BI Tools
+2919,Python,Programming
+2919,SQL,Core Analytics
+2919,Spark,Data Engineering
+2920,Power BI,BI Tools
+2921,Forecasting,Statistics
+2921,Looker,BI Tools
+2921,Power BI,BI Tools
+2921,SQL,Core Analytics
+2921,Tableau,BI Tools
+2922,Data Quality,Core Analytics
+2922,Machine Learning,AI Analytics
+2923,Data Cleaning,Core Analytics
+2923,Data Visualization,BI Tools
+2923,Python,Programming
+2923,SQL,Core Analytics
+2924,BigQuery,Data Engineering
+2924,LLMs,AI Analytics
+2924,Tableau,BI Tools
+2925,Data Governance,Data Engineering
+2925,Data Quality,Core Analytics
+2925,SQL,Core Analytics
+2926,Dashboarding,BI Tools
+2926,SQL,Core Analytics
+2926,Tableau,BI Tools
+2927,AWS,Cloud
+2927,Azure,Cloud
+2927,Data Modeling,Data Engineering
+2927,Power BI,BI Tools
+2927,Redshift,Data Engineering
+2928,Agile,Business Skills
+2928,Azure,Cloud
+2928,SQL,Core Analytics
+2930,LLMs,AI Analytics
+2930,Python,Programming
+2930,SQL,Core Analytics
+2932,Power BI,BI Tools
+2932,SQL,Core Analytics
+2933,Power BI,BI Tools
+2933,SQL,Core Analytics
+2934,AWS,Cloud
+2934,Redshift,Data Engineering
+2934,SQL,Core Analytics
+2934,Snowflake,Data Engineering
+2935,AWS,Cloud
+2935,Azure,Cloud
+2935,Forecasting,Statistics
+2935,GCP,Cloud
+2935,Predictive Modeling,Statistics
+2938,Python,Programming
+2939,Agile,Business Skills
+2940,Agile,Business Skills
+2943,Snowflake,Data Engineering
+2943,Stakeholder Communication,Business Skills
+2944,dbt,Data Engineering
+2945,Data Quality,Core Analytics
+2946,Data Visualization,BI Tools
+2946,Forecasting,Statistics
+2947,Dashboarding,BI Tools
+2947,Power BI,BI Tools
+2947,Python,Programming
+2948,Agile,Business Skills
+2948,Python,Programming
+2948,SQL,Core Analytics
+2949,Data Quality,Core Analytics
+2950,Agile,Business Skills
+2950,Qlik,BI Tools
+2950,SQL,Core Analytics
+2950,Stakeholder Communication,Business Skills
+2951,Business Storytelling,Business Skills
+2951,Power BI,BI Tools
+2951,SQL,Core Analytics
+2953,AWS,Cloud
+2953,Git,Programming
+2953,Python,Programming
+2953,SQL,Core Analytics
+2953,Statistics,Statistics
+2954,Advanced Excel,Core Analytics
+2954,Data Quality,Core Analytics
+2954,Excel,Core Analytics
+2955,BigQuery,Data Engineering
+2955,Machine Learning,AI Analytics
+2955,Python,Programming
+2956,Data Warehousing,Data Engineering
+2956,Redshift,Data Engineering
+2957,Agile,Business Skills
+2957,Data Modeling,Data Engineering
+2957,Machine Learning,AI Analytics
+2958,Machine Learning,AI Analytics
+2958,Power BI,BI Tools
+2958,Python,Programming
+2958,Tableau,BI Tools
+2959,Agile,Business Skills
+2959,Data Governance,Data Engineering
+2959,Data Visualization,BI Tools
+2959,Power BI,BI Tools
+2960,Agile,Business Skills
+2960,Data Governance,Data Engineering
+2960,Data Visualization,BI Tools
+2960,Power BI,BI Tools
+2961,Machine Learning,AI Analytics
+2961,Power BI,BI Tools
+2961,Stakeholder Communication,Business Skills
+2962,Data Warehousing,Data Engineering
+2963,Azure,Cloud
+2963,Business Storytelling,Business Skills
+2963,DAX,BI Tools
+2963,Excel,Core Analytics
+2963,Power BI,BI Tools
+2963,Python,Programming
+2964,Excel,Core Analytics
+2964,Requirements Gathering,Business Skills
+2964,Tableau,BI Tools
+2966,DAX,BI Tools
+2966,Dashboarding,BI Tools
+2966,Data Modeling,Data Engineering
+2966,KPI Reporting,Business Skills
+2966,Power BI,BI Tools
+2966,SQL,Core Analytics
+2967,Data Modeling,Data Engineering
+2967,Forecasting,Statistics
+2967,SQL,Core Analytics
+2968,Forecasting,Statistics
+2970,Forecasting,Statistics
+2971,Agile,Business Skills
+2972,Forecasting,Statistics
+2972,Power BI,BI Tools
+2972,Python,Programming
+2974,SQL,Core Analytics
+2974,Statistics,Statistics
+2975,Agile,Business Skills
+2975,Jira,Business Skills
+2975,Stakeholder Communication,Business Skills
+2976,AWS,Cloud
+2976,Machine Learning,AI Analytics
+2976,Redshift,Data Engineering
+2976,SQL,Core Analytics
+2978,Power BI,BI Tools
+2978,Python,Programming
+2978,Snowflake,Data Engineering
+2979,Excel,Core Analytics
+2980,Python,Programming
+2980,SQL,Core Analytics
+2980,Snowflake,Data Engineering
+2981,Data Modeling,Data Engineering
+2981,Machine Learning,AI Analytics
+2982,Dashboarding,BI Tools
+2982,KPI Reporting,Business Skills
+2982,Predictive Modeling,Statistics
+2984,Agile,Business Skills
+2985,Requirements Gathering,Business Skills
+2986,Dashboarding,BI Tools
+2986,Data Quality,Core Analytics
+2986,Power BI,BI Tools
+2986,SQL,Core Analytics
+2986,Tableau,BI Tools
+2988,Power BI,BI Tools
+2988,SQL,Core Analytics
+2990,A/B Testing,Statistics
+2990,BigQuery,Data Engineering
+2990,Google Analytics,BI Tools
+2990,Power BI,BI Tools
+2990,Statistics,Statistics
+2991,Azure,Cloud
+2991,Data Quality,Core Analytics
+2991,ETL,Data Engineering
+2991,Python,Programming
+2992,Tableau,BI Tools
+2994,Business Storytelling,Business Skills
+2995,Excel,Core Analytics
+2997,Python,Programming
+2997,SQL,Core Analytics
+2998,Excel,Core Analytics
+2998,SQL,Core Analytics
+2998,Tableau,BI Tools
+3000,Dashboarding,BI Tools
+3000,Excel,Core Analytics
+3000,Power BI,BI Tools
+3001,SQL,Core Analytics
+3003,Data Quality,Core Analytics
+3003,Forecasting,Statistics
+3003,Power BI,BI Tools
+3008,Data Modeling,Data Engineering
+3009,Azure,Cloud
+3009,Hadoop,Data Engineering
+3009,Power BI,BI Tools
+3011,Azure,Cloud
+3013,Requirements Gathering,Business Skills
+3014,Agile,Business Skills
+3014,SQL,Core Analytics
+3015,SQL,Core Analytics
+3016,SQL,Core Analytics
+3017,Dashboarding,BI Tools
+3017,Data Modeling,Data Engineering
+3017,Excel,Core Analytics
+3017,Power BI,BI Tools
+3017,Python,Programming
+3019,Agile,Business Skills
+3019,Data Modeling,Data Engineering
+3024,Stakeholder Communication,Business Skills
+3025,Requirements Gathering,Business Skills
+3026,Jira,Business Skills
+3027,Power BI,BI Tools
+3030,Agile,Business Skills
+3030,Jira,Business Skills
+3031,Agile,Business Skills
+3031,Git,Programming
+3032,Requirements Gathering,Business Skills
+3033,Agile,Business Skills
+3035,Requirements Gathering,Business Skills
+3039,Dashboarding,BI Tools
+3040,Agile,Business Skills
+3042,Stakeholder Communication,Business Skills
+3043,Stakeholder Communication,Business Skills
+3046,Stakeholder Communication,Business Skills
+3048,Agile,Business Skills
+3049,Requirements Gathering,Business Skills
+3050,Requirements Gathering,Business Skills
+3052,Requirements Gathering,Business Skills
+3053,Data Governance,Data Engineering
+3053,Jira,Business Skills
+3055,Stakeholder Communication,Business Skills
+3055,Statistics,Statistics
+3060,Machine Learning,AI Analytics
+3061,Python,Programming
+3061,SQL,Core Analytics
+3065,Agile,Business Skills
+3066,Agile,Business Skills
+3066,SQL,Core Analytics
+3067,Agile,Business Skills
+3067,SQL,Core Analytics
+3068,Data Quality,Core Analytics
+3069,SQL,Core Analytics
+3069,Tableau,BI Tools
+3070,SQL,Core Analytics
+3070,Tableau,BI Tools
+3071,AWS,Cloud
+3071,Data Warehousing,Data Engineering
+3071,ETL,Data Engineering
+3071,Power BI,BI Tools
+3071,Python,Programming
+3071,Spark,Data Engineering
+3072,Forecasting,Statistics
+3073,Agile,Business Skills
+3073,Communication Skills,Business Skills
+3073,SQL,Core Analytics
+3074,SQL,Core Analytics
+3076,Excel,Core Analytics
+3077,Business Storytelling,Business Skills
+3079,Agile,Business Skills
+3079,Data Modeling,Data Engineering
+3079,Data Quality,Core Analytics
+3080,Advanced Excel,Core Analytics
+3080,Business Storytelling,Business Skills
+3080,Power BI,BI Tools
+3081,Business Storytelling,Business Skills
+3081,SQL,Core Analytics
+3082,Data Warehousing,Data Engineering
+3082,SQL,Core Analytics
+3083,Agile,Business Skills
+3083,Data Quality,Core Analytics
+3084,Data Quality,Core Analytics
+3085,Power BI,BI Tools
+3089,Requirements Gathering,Business Skills
+3089,SQL,Core Analytics
+3091,Agile,Business Skills
+3092,Forecasting,Statistics
+3093,Stakeholder Communication,Business Skills
+3094,Generative AI,AI Analytics
+3094,LLMs,AI Analytics
+3094,NumPy,Programming
+3094,Requirements Gathering,Business Skills
+3094,SQL,Core Analytics
+3094,Scikit-learn,Programming
+3096,Machine Learning,AI Analytics
+3096,Python,Programming
+3098,Forecasting,Statistics
+3098,KPI Reporting,Business Skills
+3100,Python,Programming
+3101,Generative AI,AI Analytics
+3102,Data Quality,Core Analytics
+3103,Data Quality,Core Analytics
+3103,Jira,Business Skills
+3104,Requirements Gathering,Business Skills
+3106,Data Quality,Core Analytics
+3109,Power BI,BI Tools
+3109,Python,Programming
+3110,Communication Skills,Business Skills
+3110,Data Modeling,Data Engineering
+3110,Data Visualization,BI Tools
+3110,SQL,Core Analytics
+3110,Statistics,Statistics
+3111,Statistics,Statistics
+3112,Power BI,BI Tools
+3112,SQL,Core Analytics
+3113,Data Governance,Data Engineering
+3113,Power BI,BI Tools
+3114,Power BI,BI Tools
+3114,Python,Programming
+3116,Data Quality,Core Analytics
+3117,Agile,Business Skills
+3117,SQL,Core Analytics
+3118,Data Warehousing,Data Engineering
+3118,Power BI,BI Tools
+3118,SQL,Core Analytics
+3119,Data Modeling,Data Engineering
+3119,Python,Programming
+3119,SQL,Core Analytics
+3119,Snowflake,Data Engineering
+3120,Data Modeling,Data Engineering
+3122,Requirements Gathering,Business Skills
+3123,Dashboarding,BI Tools
+3123,Requirements Gathering,Business Skills
+3125,Stakeholder Communication,Business Skills
+3126,Requirements Gathering,Business Skills
+3129,Agile,Business Skills
+3129,Communication Skills,Business Skills
+3130,Data Visualization,BI Tools
+3131,Agile,Business Skills
+3132,Forecasting,Statistics
+3132,Regression,Statistics
+3133,Agile,Business Skills
+3133,Jira,Business Skills
+3133,Requirements Gathering,Business Skills
+3134,Requirements Gathering,Business Skills
+3135,Agile,Business Skills
+3136,Business Storytelling,Business Skills
+3137,Agile,Business Skills
+3137,SSIS,Data Engineering
+3138,Data Governance,Data Engineering
+3138,Tableau,BI Tools
+3139,Advanced Excel,Core Analytics
+3139,SQL,Core Analytics
+3139,SSIS,Data Engineering
+3140,Requirements Gathering,Business Skills
+3142,Data Visualization,BI Tools
+3142,Excel,Core Analytics
+3142,Power BI,BI Tools
+3142,SQL,Core Analytics
+3142,Tableau,BI Tools
+3143,Jira,Business Skills
+3146,Data Modeling,Data Engineering
+3146,Power BI,BI Tools
+3147,Git,Programming
+3147,Python,Programming
+3147,SQL,Core Analytics
+3147,Snowflake,Data Engineering
+3147,Tableau,BI Tools
+3148,Data Governance,Data Engineering
+3148,Data Quality,Core Analytics
+3148,Machine Learning,AI Analytics
+3149,Business Storytelling,Business Skills
+3149,Python,Programming
+3149,Spark,Data Engineering
+3150,SQL,Core Analytics
+3151,Data Visualization,BI Tools
+3151,Predictive Modeling,Statistics
+3151,Statistics,Statistics
+3151,Tableau,BI Tools
+3152,Data Cleaning,Core Analytics
+3152,Data Warehousing,Data Engineering
+3152,SQL,Core Analytics
+3153,Data Cleaning,Core Analytics
+3153,Machine Learning,AI Analytics
+3153,Predictive Modeling,Statistics
+3153,Regression,Statistics
+3153,SQL,Core Analytics
+3153,Statistics,Statistics
+3154,Data Quality,Core Analytics
+3155,Data Quality,Core Analytics
+3156,Data Modeling,Data Engineering
+3156,Python,Programming
+3156,dbt,Data Engineering
+3157,GCP,Cloud
+3158,SQL,Core Analytics
+3160,Data Quality,Core Analytics
+3160,SSIS,Data Engineering
+3161,Machine Learning,AI Analytics
+3161,SQL,Core Analytics
+3163,Power BI,BI Tools
+3165,Dashboarding,BI Tools
+3165,Excel,Core Analytics
+3165,Power BI,BI Tools
+3165,SQL,Core Analytics
+3166,Statistics,Statistics
+3167,Agile,Business Skills
+3168,Excel,Core Analytics
+3168,GCP,Cloud
+3168,Power BI,BI Tools
+3168,Statistics,Statistics
+3170,Advanced Excel,Core Analytics
+3170,Data Governance,Data Engineering
+3172,Requirements Gathering,Business Skills
+3173,Requirements Gathering,Business Skills
+3174,SQL,Core Analytics
+3174,Statistics,Statistics
+3175,Agile,Business Skills
+3175,Requirements Gathering,Business Skills
+3176,Agile,Business Skills
+3178,SQL,Core Analytics
+3179,Stakeholder Communication,Business Skills
+3181,SQL,Core Analytics
+3182,Data Quality,Core Analytics
+3182,Forecasting,Statistics
+3183,Business Storytelling,Business Skills
+3183,Data Quality,Core Analytics
+3183,Python,Programming
+3183,Requirements Gathering,Business Skills
+3183,Spark,Data Engineering
+3183,Statistics,Statistics
+3184,Data Visualization,BI Tools
+3184,Python,Programming
+3184,SQL,Core Analytics
+3185,Data Quality,Core Analytics
+3185,Data Visualization,BI Tools
+3185,Power BI,BI Tools
+3186,Statistics,Statistics
+3188,Data Quality,Core Analytics
+3188,Machine Learning,AI Analytics
+3191,Requirements Gathering,Business Skills
+3191,Stakeholder Communication,Business Skills
+3191,Tableau,BI Tools
+3192,Agile,Business Skills
+3194,Data Quality,Core Analytics
+3194,Excel,Core Analytics
+3195,Data Quality,Core Analytics
+3196,Python,Programming
+3196,SQL,Core Analytics
+3197,Power BI,BI Tools
+3200,Forecasting,Statistics
+3201,Communication Skills,Business Skills
+3204,Requirements Gathering,Business Skills
+3206,Requirements Gathering,Business Skills
+3207,Jira,Business Skills
+3207,Requirements Gathering,Business Skills
+3209,Data Quality,Core Analytics
+3210,Data Visualization,BI Tools
+3210,Power BI,BI Tools
+3210,Python,Programming
+3210,SQL,Core Analytics
+3211,Requirements Gathering,Business Skills
+3211,SQL,Core Analytics
+3212,Data Quality,Core Analytics
+3212,Tableau,BI Tools
+3214,Agile,Business Skills
+3215,Agile,Business Skills
+3215,Data Quality,Core Analytics
+3216,Data Quality,Core Analytics
+3217,Requirements Gathering,Business Skills
+3218,Requirements Gathering,Business Skills
+3218,SQL,Core Analytics
+3219,Agile,Business Skills
+3219,Requirements Gathering,Business Skills
+3219,SQL,Core Analytics
+3220,Requirements Gathering,Business Skills
+3220,SQL,Core Analytics
+3221,SQL,Core Analytics
+3222,Data Quality,Core Analytics
+3223,Agile,Business Skills
+3223,Stakeholder Communication,Business Skills
+3224,Excel,Core Analytics
+3225,Requirements Gathering,Business Skills
+3226,SQL,Core Analytics
+3227,Requirements Gathering,Business Skills
+3228,Business Storytelling,Business Skills
+3229,Agile,Business Skills
+3229,Python,Programming
+3230,Agile,Business Skills
+3230,Data Modeling,Data Engineering
+3231,Agile,Business Skills
+3231,Data Quality,Core Analytics
+3231,Jira,Business Skills
+3231,SQL,Core Analytics
+3232,Requirements Gathering,Business Skills
+3234,Agile,Business Skills
+3235,Agile,Business Skills
+3236,Requirements Gathering,Business Skills
+3239,Requirements Gathering,Business Skills
+3240,Agile,Business Skills
+3242,Git,Programming
+3244,Requirements Gathering,Business Skills
+3246,Agile,Business Skills
+3246,Jira,Business Skills
+3247,Data Modeling,Data Engineering
+3247,Data Warehousing,Data Engineering
+3247,Requirements Gathering,Business Skills
+3248,Agile,Business Skills
+3248,Jira,Business Skills
+3249,Requirements Gathering,Business Skills
+3250,Excel,Core Analytics
+3251,Data Visualization,BI Tools
+3251,SQL,Core Analytics
+3252,Requirements Gathering,Business Skills
+3252,SQL,Core Analytics
+3253,Agile,Business Skills
+3254,SQL,Core Analytics
+3255,Power BI,BI Tools
+3255,SQL,Core Analytics
+3257,Communication Skills,Business Skills
+3260,LLMs,AI Analytics
+3260,Power BI,BI Tools
+3261,Python,Programming
+3262,Azure,Cloud
+3262,Power BI,BI Tools
+3262,Qlik,BI Tools
+3263,Agile,Business Skills
+3263,Requirements Gathering,Business Skills
+3264,Dashboarding,BI Tools
+3264,Tableau,BI Tools
+3266,Data Quality,Core Analytics
+3267,Business Storytelling,Business Skills
+3267,Data Visualization,BI Tools
+3267,Power BI,BI Tools
+3267,Python,Programming
+3267,SQL,Core Analytics
+3270,Agile,Business Skills
+3270,Git,Programming
+3271,Machine Learning,AI Analytics
+3271,Power BI,BI Tools
+3271,Python,Programming
+3271,SQL,Core Analytics
+3271,Spark,Data Engineering
+3271,Statistics,Statistics
+3272,Agile,Business Skills
+3272,Jira,Business Skills
+3272,Requirements Gathering,Business Skills
+3272,SQL,Core Analytics
+3273,Agile,Business Skills
+3274,Data Warehousing,Data Engineering
+3274,ETL,Data Engineering
+3274,Requirements Gathering,Business Skills
+3274,SSIS,Data Engineering
+3275,SQL,Core Analytics
+3276,Requirements Gathering,Business Skills
+3279,SQL,Core Analytics
+3281,Python,Programming
+3282,Dashboarding,BI Tools
+3283,Data Warehousing,Data Engineering
+3283,Machine Learning,AI Analytics
+3283,Power BI,BI Tools
+3283,Python,Programming
+3285,Advanced Excel,Core Analytics
+3285,Azure,Cloud
+3285,Power BI,BI Tools
+3285,Python,Programming
+3286,ETL,Data Engineering
+3286,Power BI,BI Tools
+3286,Python,Programming
+3287,Data Visualization,BI Tools
+3287,Power BI,BI Tools
+3287,Regression,Statistics
+3287,Statistics,Statistics
+3287,Tableau,BI Tools
+3289,Databricks,Data Engineering
+3289,Tableau,BI Tools
+3291,Agile,Business Skills
+3292,Excel,Core Analytics
+3292,Power BI,BI Tools
+3292,Requirements Gathering,Business Skills
+3294,SQL,Core Analytics
+3295,Data Visualization,BI Tools
+3295,Excel,Core Analytics
+3295,Power BI,BI Tools
+3295,Python,Programming
+3295,SQL,Core Analytics
+3296,Advanced Excel,Core Analytics
+3296,Excel,Core Analytics
+3296,SQL,Core Analytics
+3299,Power BI,BI Tools
+3300,Requirements Gathering,Business Skills
+3301,Requirements Gathering,Business Skills
+3302,KPI Reporting,Business Skills
+3302,Python,Programming
+3303,Data Warehousing,Data Engineering
+3303,Power BI,BI Tools
+3304,Data Quality,Core Analytics
+3304,Excel,Core Analytics
+3305,Excel,Core Analytics
+3305,Power BI,BI Tools
+3305,SQL,Core Analytics
+3306,Communication Skills,Business Skills
+3307,Communication Skills,Business Skills
+3309,ETL,Data Engineering
+3310,Communication Skills,Business Skills
+3310,ETL,Data Engineering
+3310,Power BI,BI Tools
+3310,SQL,Core Analytics
+3312,Machine Learning,AI Analytics
+3315,Excel,Core Analytics
+3316,Data Quality,Core Analytics
+3320,Data Quality,Core Analytics
+3322,Excel,Core Analytics
+3324,Communication Skills,Business Skills
+3324,Requirements Gathering,Business Skills
+3325,Excel,Core Analytics
+3326,SQL,Core Analytics
+3326,Tableau,BI Tools
+3327,SQL,Core Analytics
+3327,Tableau,BI Tools
+3328,Jira,Business Skills
+3329,Google Analytics,BI Tools

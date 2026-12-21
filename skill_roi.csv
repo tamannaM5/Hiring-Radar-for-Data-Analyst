@@ -1,0 +1,42 @@
+skill,category,jobs_requiring,jobs_crossing,avg_match_gain
+Tableau,BI Tools,156,59,23.6
+Machine Learning,AI Analytics,92,35,25.8
+Data Quality,Core Analytics,94,20,27.9
+Data Modeling,Data Engineering,68,20,26.8
+Predictive Modeling,Statistics,34,18,25.7
+Data Warehousing,Data Engineering,43,15,24.7
+Agile,Business Skills,76,14,29.3
+Business Storytelling,Business Skills,22,12,26.0
+Stakeholder Communication,Business Skills,52,11,30.3
+ETL,Data Engineering,49,11,22.8
+Requirements Gathering,Business Skills,45,11,29.0
+Snowflake,Data Engineering,29,10,25.3
+Data Governance,Data Engineering,23,10,27.2
+Jira,Business Skills,51,9,29.1
+Azure,Cloud,43,8,23.8
+Forecasting,Statistics,28,7,27.4
+Google Analytics,BI Tools,14,6,26.3
+R,Programming,11,6,21.7
+AWS,Cloud,26,5,22.9
+Looker,BI Tools,15,5,19.2
+Qlik,BI Tools,12,5,23.3
+SSIS,Data Engineering,7,5,26.7
+GCP,Cloud,18,4,22.2
+Redshift,Data Engineering,16,4,22.6
+Spark,Data Engineering,15,4,21.2
+Google Sheets,Core Analytics,8,4,22.4
+Databricks,Data Engineering,22,3,22.3
+Power Query,BI Tools,9,3,22.3
+Looker Studio,BI Tools,7,3,22.5
+Regression,Statistics,6,3,18.1
+A/B Testing,Statistics,4,2,21.2
+Funnel Analysis,Product Analytics,3,2,22.2
+NLP,AI Analytics,14,1,23.7
+Generative AI,AI Analytics,8,1,24.1
+Hadoop,Data Engineering,8,1,26.9
+LLMs,AI Analytics,3,1,27.8
+Scikit-learn,Programming,3,1,22.2
+Customer Segmentation,Marketing Analytics,1,1,16.7
+BigQuery,Data Engineering,16,0,22.4
+Prompt Engineering,AI Analytics,2,0,25.0
+dbt,Data Engineering,2,0,29.2
